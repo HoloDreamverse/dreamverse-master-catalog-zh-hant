@@ -62,7 +62,7 @@
 {"id":"la-help_category-faq-questions-3-title","data":{"id":"la-help_category-faq-questions-3-title","text":"未收到登入獎勵。"}}
 {"id":"la-help_category-faq-questions-4-text","data":{"id":"la-help_category-faq-questions-4-text","text":"持有上限為999999999。\n超過持有上限的部分將會自動送至禮物盒。"}}
 {"id":"la-help_category-faq-questions-4-title","data":{"id":"la-help_category-faq-questions-4-title","text":"硬幣、道具有持有上限嗎？"}}
-{"id":"la-help_category-faq-questions-5-text","data":{"id":"la-help_category-faq-questions-5-text","text":"禮物領取紀錄，最多顯示前100筆。\n超過100筆將依序刪除最早紀錄。"}}
+{"id":"la-help_category-faq-questions-5-text","data":{"id":"la-help_category-faq-questions-5-text","text":"禮物領取紀錄，最多顯示前500筆。\n超過500筆將依序刪除最早紀錄。"}}
 {"id":"la-help_category-faq-questions-5-title","data":{"id":"la-help_category-faq-questions-5-title","text":"無法查看禮物領取紀錄。"}}
 {"id":"la-help_category-faq-questions-6-text","data":{"id":"la-help_category-faq-questions-6-text","text":"部分禮物盒設有領取期限。\n可透過禮物盒畫面查看各禮物盒的領取期限。\n逾期將自動刪除，請儘早領取。"}}
 {"id":"la-help_category-faq-questions-6-title","data":{"id":"la-help_category-faq-questions-6-title","text":"尚未領取的禮物消失了。"}}
@@ -158,6 +158,8 @@
 {"id":"la-help_category-help-game-7-title","data":{"id":"la-help_category-help-game-7-title","text":"關於夜色追逐戰"}}
 {"id":"la-help_category-help-game-8-text","data":{"id":"la-help_category-help-game-8-text","text":"水花飛球是分成3隊，每隊3人，操控快艇將球射入對手球門的水上小遊戲。\n任一隊伍達到指定分數、分數歸零或限定時間歸零，遊戲即結束。\n可依隊伍排名與個人成績獲得獎勵。\n此遊戲僅支援「多人遊玩」，最多可9人同遊。\n\n請點選水花飛球主畫面中的［？］查看遊戲規則等詳情。"}}
 {"id":"la-help_category-help-game-8-title","data":{"id":"la-help_category-help-game-8-title","text":"關於水花飛球"}}
+{"id":"la-help_category-help-game-9-text","data":{"id":"la-help_category-help-game-9-text","text":"漂漂大亂鬥是操作移動方式各不相同的holo成員，設法讓對方隊長落水的小遊戲。\n讓對方隊長落水，或讓我方隊長衝鋒陷陣即可獲勝。\n\n可依勝負結果獲得獎勵。\n分「單人遊玩」與「多人遊玩」兩種遊玩模式。\n在「多人遊玩」模式中，最多可2人同遊。\n\n請點選漂漂大亂鬥主畫面中的［？］查看遊戲規則等詳情。\n\n▼監修\n漂漂大亂鬥採用「動物將棋」的遊戲規則。\n「動物將棋」遊戲設計及本遊戲監修：北尾まどか"}}
+{"id":"la-help_category-help-game-9-title","data":{"id":"la-help_category-help-game-9-title","text":"關於漂漂大亂鬥"}}
 {"id":"la-help_category-help-item-1-text","data":{"id":"la-help_category-help-item-1-text","text":"可在持有物中查看持有的各種道具數量、用途與獲得方法。\n設有使用期限的道具，會顯示使用期限。\n※超過使用期限的道具將會消失。"}}
 {"id":"la-help_category-help-item-1-title","data":{"id":"la-help_category-help-item-1-title","text":"關於持有物"}}
 {"id":"la-help_category-help-item-2-text","data":{"id":"la-help_category-help-item-2-text","text":"自選禮盒是可自選1個心愛道具的獎勵盒。\n選擇持有物中的自選禮盒，即可選擇道具。"}}
@@ -206,7 +208,7 @@
 {"id":"la-help_category-help-profile-1-title","data":{"id":"la-help_category-help-profile-1-title","text":"關於個人檔案"}}
 {"id":"la-help_category-help-profile-2-text","data":{"id":"la-help_category-help-profile-2-text","text":"自訂個人檔案將會顯示於個人檔案、排名與多人遊玩等畫面。\n可以成員與回憶卡為模板，在上面自由設置稱號與貼圖物件。\n最多可儲存20個已建立的自訂個人檔案（含預設檔案）。"}}
 {"id":"la-help_category-help-profile-2-title","data":{"id":"la-help_category-help-profile-2-title","text":"關於自訂個人檔案"}}
-{"id":"la-help_category-help-profile-3-text","data":{"id":"la-help_category-help-profile-3-text","text":"個人檔案的基本資訊、holo成員、Live、遊戲可切換為公開/非公開。\n可在各項資訊下方進行切換。"}}
+{"id":"la-help_category-help-profile-3-text","data":{"id":"la-help_category-help-profile-3-text","text":"個人檔案的基本資訊、holo成員、Live、遊戲等各項目可切換為「公開」、「非公開」或「僅限好友可見」。\n\n公開設定可在個人檔案下方進行切換。"}}
 {"id":"la-help_category-help-profile-3-title","data":{"id":"la-help_category-help-profile-3-title","text":"關於公開設定"}}
 {"id":"la-help_category-help-profile-4-text","data":{"id":"la-help_category-help-profile-4-text","text":"可在5個欄位內自由設置個人檔案的稱號。\n稱號占用的欄位數將依尺寸而定。\n\n▼各種尺寸占用的欄位數\n・S尺寸：1個欄位\n・M尺寸：2個欄位\n・L尺寸：3個欄位"}}
 {"id":"la-help_category-help-profile-4-title","data":{"id":"la-help_category-help-profile-4-title","text":"關於稱號"}}
@@ -232,6 +234,8 @@
 {"id":"la-help_category-help-rhythm-11-title","data":{"id":"la-help_category-help-rhythm-11-title","text":"關於多人Live"}}
 {"id":"la-help_category-help-rhythm-12-text","data":{"id":"la-help_category-help-rhythm-12-text","text":"自動Live是消耗自動票券自動遊玩Live的功能。\n在Live前的隊伍編組畫面開啟「AUTO」設定即可使用。\n\n遊玩自動Live，判定僅限專用「AUTO」，不會觸發Combo分數加成。\n判定等資訊亦不會顯示於結算畫面。\n\n※遊玩自動Live，無法達成部分成就。"}}
 {"id":"la-help_category-help-rhythm-12-title","data":{"id":"la-help_category-help-rhythm-12-title","text":"關於自動Live？"}}
+{"id":"la-help_category-help-rhythm-13-text","data":{"id":"la-help_category-help-rhythm-13-text","text":"挑戰Live是挑戰各舞台的指定曲，並達成目標分數的Live玩法。\n達成目標分數即可過關舞台並獲得獎勵，前進至下一舞台。\n※已過關的舞台無法再次挑戰。\n\n編入各舞台設定的加成成員，即可獲得加成效果，提升隊伍分數。\n套用加成效果時，隊伍分數下方會顯示「＋加成效果值」。\n※加成效果值不會計入隊伍分數的合計數值。\n※判斷是否達成成就時，不會採計隊伍分數加上加成效果值後的數值。\n※不包含加成成員加成效果的分數，將會計入各樂曲的最高分等紀錄中。\n\n請點選挑戰Live主畫面中的［？］查看遊戲規則等詳情。"}}
+{"id":"la-help_category-help-rhythm-13-title","data":{"id":"la-help_category-help-rhythm-13-title","text":"關於挑戰Live"}}
 {"id":"la-help_category-help-rhythm-2-text","data":{"id":"la-help_category-help-rhythm-2-text","text":"隊伍中可編入1名holo成員為隊長與5名隊員。\n每位holo成員最多可編入10組隊伍。\n\n隊伍分數是影響Live分數的指標參數。\n隊伍分數越高，獲得分數也會提升。\n隊長的服裝技能、成員的能力與技能等皆會影響隊伍分數。\n\n※主動技能是否平均發動，將會影響隊伍分數，因此依編組不同，解鎖Holo成員面板的「提升技能發動頻率」可能導致數值下降。"}}
 {"id":"la-help_category-help-rhythm-2-title","data":{"id":"la-help_category-help-rhythm-2-title","text":"關於隊伍"}}
 {"id":"la-help_category-help-rhythm-3-text","data":{"id":"la-help_category-help-rhythm-3-text","text":"音符是在Live中沿著軌道流動的圖示。\n當軌道上流動的音符與判定線重合時，依不同音符的操作方式進行操作，即會進行判定。\n\n判定種類分PERFECT、GREAT、GOOD、BAD、MISS，將會影響分數與Combo。\n判定為GREAT以上時，將持續累積Combo。判定為GOOD、BAD、MISS時，則會中斷Combo。\n判定為BAD、MISS時，生命值會同步減少。\n\n音符分為以下幾種。\n\n▼藍色一般音符\n需與判定線重合時點擊\n\n▼粉紅色滑動音符\n音符落下時滑動\n※當連續出現滑動音符時，可以將手指放在畫面上連續進行滑動。\n\n▼綠色長條音符\n長按音符並沿著軌跡滑動\n※長條音符到達終點時，即使沒有抓準時機放開手指，也不會影響判定。\n※長條音符途中短暫鬆開手指仍可持續，因此在需要滑動的譜面中，可以切換手指接續操作。\n\n▼黃色重音音符\n較容易出現PERFECT判定，且具特殊點擊音效的音符\n\n▼灰色音符\n開啟Live選項的節奏輔助後，反拍等節奏的一般音符將會變成灰色，有助於更準確地掌握節奏。"}}
@@ -250,7 +254,7 @@
 {"id":"la-help_category-help-rhythm-9-title","data":{"id":"la-help_category-help-rhythm-9-title","text":"關於樂曲商店"}}
 {"id":"la-help_category-help-shop-1-text","data":{"id":"la-help_category-help-shop-1-text","text":"可在商店購買藍鑽石、禮包、Holo通行證、豪華任務通行證與加入會員資格。\n\n還可在兌換Holo貼紙中使用兌換Holo貼紙道具，在兌換特殊Holo貼紙中使用兌換特殊Holo貼紙道具。"}}
 {"id":"la-help_category-help-shop-1-title","data":{"id":"la-help_category-help-shop-1-title","text":"關於商店"}}
-{"id":"la-help_category-help-shop-2-text","data":{"id":"la-help_category-help-shop-2-text","text":"Holo通行證是支付月費即可享有各種特典的月費制服務。\n\n▼有效期限內的特典\n・獎勵加成：過關Live與小遊戲的獎勵提升為2倍。\n・提升能量上限：Live能量與小遊戲能量上限值提升為2倍。\n\n※活動Pt、活動徽章亦適用獎勵加成。\n\n▼購買/續訂的特典\n・購買/續訂時，將獲得藍鑽石×360。\n\n▼注意事項\n・Holo通行證的有效期限為購買/續訂日起1個月。\n・訂閱中的Holo通行證在有效期限結束後將會自動續訂。\n・Steam版無法購買。但在iOS、Android版購買的Holo通行證效果同樣適用於Steam版。\n・請透過［夢幻樂園］→［選單］→［商店］→［Holo通行證］，點選「＋」後，從畫面中顯示的「詳情」中查看Holo通行證的取消方法。"}}
+{"id":"la-help_category-help-shop-2-text","data":{"id":"la-help_category-help-shop-2-text","text":"Holo通行證是支付月費即可享有各種特典的月費制服務。\n\n▼有效期限內的特典\n・獎勵加成：Live與小遊戲的獎勵提升為2倍。\n・提升能量上限：Live能量與小遊戲能量上限值提升為2倍。\n\n※活動Pt、活動徽章亦適用獎勵加成。\n※每首樂曲的達成獎勵不適用獎勵加成。\n※關卡、多人遊玩的私人房間，以及漂漂大亂鬥的NORMAL模式不適用獎勵加成。  \n\n▼加入/續訂的特典\n・購買/續訂時，將獲得藍鑽石×360。\n\n▼注意事項\n・Holo通行證的有效期限為購買/續訂日起1個月。\n・訂閱中的Holo通行證在有效期限結束後將會自動續訂。\n・Steam版無法購買。但在iOS、Android版購買的Holo通行證效果同樣適用於Steam版。\n・請透過［夢幻樂園］→［選單］→［商店］→［Holo通行證］，點選「＋」後，從畫面中顯示的「詳情」中查看Holo通行證的取消方法。"}}
 {"id":"la-help_category-help-shop-2-title","data":{"id":"la-help_category-help-shop-2-title","text":"關於Holo通行證"}}
 {"id":"la-help_category-help-shop-3-text","data":{"id":"la-help_category-help-shop-3-text","text":"會員資格是支付月費即可享有各種特典的訂閱制服務。\n每位holo成員皆有專屬的會員資格與特典內容。\n\n▼有效期間內的特典\n・加入特典貼圖\n・加入特典稱號\n・官方粉絲標誌\n※每位holo成員的特典內容各有不同。\n※超過有效期限將無法使用。\n\n▼加入/續訂的特典\n▽初次訂閱時\n・該名holo成員的會員獎牌×6（其中3枚為初次訂閱特典）\n\n▽第二次起訂閱時\n・該名holo成員的會員獎牌×3\n\n▽續訂時\n・該名holo成員的會員獎牌×3\n\n※於加入/續訂後登入時發放。\n※會員獎牌可兌換會員專區的道具。\n※使用會員獎牌兌換的特典，取消會員資格後仍可使用。\n※解鎖指定的holo成員後，即可使用會員特典的表情與樂園服裝。\n\n▼注意事項\n・會員資格的有效期限為加入/續訂日起1個月。\n・訂閱中的會員資格在有效期限結束後將會自動續訂。\n・Steam版無法加入。但在iOS、Android版加入會員資格的特典同樣適用於Steam版。\n・請透過［夢幻樂園］→［選單］→［商店］→［會員資格］，點選「＋」後，從畫面中顯示的「詳情」中查看會員資格的取消方法。"}}
 {"id":"la-help_category-help-shop-3-title","data":{"id":"la-help_category-help-shop-3-title","text":"關於會員資格"}}

@@ -18,6 +18,8 @@
 {"id":"la-mini_game-jump_rope-name","data":{"id":"la-mini_game-jump_rope-name","text":"蹦蹦大跳繩"}}
 {"id":"la-mini_game-jump_rope-ranking_score_type_lang_id","data":{"id":"la-mini_game-jump_rope-ranking_score_type_lang_id","text":"SCORE"}}
 {"id":"la-mini_game-jump_rope-ranking_view_description_lang_id","data":{"id":"la-mini_game-jump_rope-ranking_view_description_lang_id","text":"最佳分數 顯示前100名"}}
+{"id":"la-mini_game-shogi-description","data":{"id":"la-mini_game-shogi-description","text":"在水上浮台讓對手落水的策略遊戲"}}
+{"id":"la-mini_game-shogi-name","data":{"id":"la-mini_game-shogi-name","text":"漂漂大亂鬥"}}
 {"id":"la-mini_game-splash_ball-description","data":{"id":"la-mini_game-splash_ball-description","text":"團隊遊戲，目標是將球射入球門。"}}
 {"id":"la-mini_game-splash_ball-name","data":{"id":"la-mini_game-splash_ball-name","text":"水花飛球"}}
 {"id":"la-mini_game-splash_ball-ranking_score_type_lang_id","data":{"id":"la-mini_game-splash_ball-ranking_score_type_lang_id","text":"分數"}}

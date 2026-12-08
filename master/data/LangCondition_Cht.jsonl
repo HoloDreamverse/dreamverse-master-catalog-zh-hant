@@ -1,5 +1,7 @@
+{"id":"la-cd-absolute_park_fishing_fish_unique_count_99","data":{"id":"la-cd-absolute_park_fishing_fish_unique_count_99","text":"解鎖條件：釣起99種魚"}}
 {"id":"la-cd-cook-unlock_normal-description","data":{"id":"la-cd-cook-unlock_normal-description","text":"過關食材妙廚房EASY模式後即可解鎖"}}
 {"id":"la-cd-cook-unlock_score_attack-description","data":{"id":"la-cd-cook-unlock_score_attack-description","text":"過關NORMAL模式＆區域關卡「享受散步＆美食的放鬆時光♪」後即可解鎖"}}
+{"id":"la-cd-event-exchange_booth_fixed_item-item-mini_game_fishing_coin","data":{"id":"la-cd-event-exchange_booth_fixed_item-item-mini_game_fishing_coin","text":"解鎖條件：通關主線關卡3章"}}
 {"id":"la-cd-exchange_booth-facility-a01-exchangebooth-facility_item-unlock","data":{"id":"la-cd-exchange_booth-facility-a01-exchangebooth-facility_item-unlock","text":"自10月起每月重置"}}
 {"id":"la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup","data":{"id":"la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup","text":"過關主線關卡「飆速！極限跑道！」後即可解鎖"}}
 {"id":"la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup-description","data":{"id":"la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup-description","text":"過關主線關卡「飆速！極限跑道！」後即可解鎖"}}
@@ -26,6 +28,7 @@
 {"id":"la-cd-park_fishing_rod-03","data":{"id":"la-cd-park_fishing_rod-03","text":"解鎖條件：釣起20種魚"}}
 {"id":"la-cd-park_fishing_rod-04","data":{"id":"la-cd-park_fishing_rod-04","text":"解鎖條件：釣起50種魚"}}
 {"id":"la-cd-perm-a01-chase","data":{"id":"la-cd-perm-a01-chase","text":"夜色追逐戰"}}
+{"id":"la-cd-perm-a03-shogi","data":{"id":"la-cd-perm-a03-shogi","text":"漂漂大亂鬥"}}
 {"id":"la-cd-player_level-10","data":{"id":"la-cd-player_level-10","text":"夢幻Rank10以上"}}
 {"id":"la-cd-player_level-15","data":{"id":"la-cd-player_level-15","text":"夢幻Rank15以上"}}
 {"id":"la-cd-player_level-20","data":{"id":"la-cd-player_level-20","text":"夢幻Rank20以上"}}
@@ -54,12 +57,16 @@
 {"id":"la-cd-quest-area-a01-28-unlock-description","data":{"id":"la-cd-quest-area-a01-28-unlock-description","text":"遊玩關卡與Live吧"}}
 {"id":"la-cd-quest-area-a01-29","data":{"id":"la-cd-quest-area-a01-29","text":"過關協奏花園主線關卡EP24即可解鎖"}}
 {"id":"la-cd-quest-area-a01-29-description","data":{"id":"la-cd-quest-area-a01-29-description","text":"過關協奏花園主線關卡EP24後即可解鎖"}}
+{"id":"la-cd-quest-area-a01-30","data":{"id":"la-cd-quest-area-a01-30","text":"推進區域關卡「前進夢想舞台！任務開始」即可解鎖"}}
+{"id":"la-cd-quest-area-a01-30-description","data":{"id":"la-cd-quest-area-a01-30-description","text":"推進區域關卡「前進夢想舞台！任務開始」後即可解鎖"}}
 {"id":"la-cd-quest-area-a02-08-unlock","data":{"id":"la-cd-quest-area-a02-08-unlock","text":"過關指定關卡吧"}}
 {"id":"la-cd-quest-area-a02-08-unlock-description","data":{"id":"la-cd-quest-area-a02-08-unlock-description","text":"過關區域關卡「特別的兩人」後即可解鎖"}}
 {"id":"la-cd-quest-area-a02-10-unlock","data":{"id":"la-cd-quest-area-a02-10-unlock","text":"達到夢幻Rank34後即可解鎖。"}}
 {"id":"la-cd-quest-area-a02-10-unlock-description","data":{"id":"la-cd-quest-area-a02-10-unlock-description","text":"遊玩關卡與Live吧"}}
 {"id":"la-cd-quest-area-a02-16-unlock","data":{"id":"la-cd-quest-area-a02-16-unlock","text":"達到夢幻Rank35後即可解鎖。"}}
 {"id":"la-cd-quest-area-a02-16-unlock-description","data":{"id":"la-cd-quest-area-a02-16-unlock-description","text":"遊玩關卡與Live吧"}}
+{"id":"la-cd-quest-area-a03-20","data":{"id":"la-cd-quest-area-a03-20","text":"過關汽水泡泡灣主線關卡EP15即可解鎖"}}
+{"id":"la-cd-quest-area-a03-20-description","data":{"id":"la-cd-quest-area-a03-20-description","text":"過關汽水泡泡灣主線關卡EP15後即可解鎖"}}
 {"id":"la-cd-quest-main-w1-01-03-unlock","data":{"id":"la-cd-quest-main-w1-01-03-unlock","text":"解鎖Holo成員吧"}}
 {"id":"la-cd-quest-main-w1-01-06-unlock","data":{"id":"la-cd-quest-main-w1-01-06-unlock","text":"過關指定關卡吧"}}
 {"id":"la-cd-quest-main-w1-01-12-unlock","data":{"id":"la-cd-quest-main-w1-01-12-unlock","text":"將夢幻Rank提升至12吧"}}

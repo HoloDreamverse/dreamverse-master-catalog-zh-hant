@@ -67,6 +67,7 @@
 {"id":"la-sdcos-00015-nrml-0003-00","data":{"id":"la-sdcos-00015-nrml-0003-00","text":"預設"}}
 {"id":"la-sdcos-00015-uniq-0003-00","data":{"id":"la-sdcos-00015-uniq-0003-00","text":"櫻花爛漫"}}
 {"id":"la-sdcos-00015-uniq-0067-00","data":{"id":"la-sdcos-00015-uniq-0067-00","text":"南國笑容"}}
+{"id":"la-sdcos-00015-uniq-0120-00","data":{"id":"la-sdcos-00015-uniq-0120-00","text":"星光方格"}}
 {"id":"la-sdcos-00016-cmmn-0000-00","data":{"id":"la-sdcos-00016-cmmn-0000-00","text":"夢幻水果糖"}}
 {"id":"la-sdcos-00016-cmmn-0001-00","data":{"id":"la-sdcos-00016-cmmn-0001-00","text":"樂園官方制服"}}
 {"id":"la-sdcos-00016-cmmn-0002-00","data":{"id":"la-sdcos-00016-cmmn-0002-00","text":"夢幻團隊T恤"}}
@@ -128,12 +129,14 @@
 {"id":"la-sdcos-00028-nrml-0023-00","data":{"id":"la-sdcos-00028-nrml-0023-00","text":"預設"}}
 {"id":"la-sdcos-00028-uniq-0023-00","data":{"id":"la-sdcos-00028-uniq-0023-00","text":"月夜王冠"}}
 {"id":"la-sdcos-00028-uniq-0070-00","data":{"id":"la-sdcos-00028-uniq-0070-00","text":"陽光公主點點風"}}
+{"id":"la-sdcos-00028-uniq-0121-00","data":{"id":"la-sdcos-00028-uniq-0121-00","text":"皇家粉彩蓬球"}}
 {"id":"la-sdcos-00030-cmmn-0000-00","data":{"id":"la-sdcos-00030-cmmn-0000-00","text":"夢幻水果糖"}}
 {"id":"la-sdcos-00030-cmmn-0001-00","data":{"id":"la-sdcos-00030-cmmn-0001-00","text":"樂園官方制服"}}
 {"id":"la-sdcos-00030-cmmn-0002-00","data":{"id":"la-sdcos-00030-cmmn-0002-00","text":"夢幻團隊T恤"}}
 {"id":"la-sdcos-00030-nrml-0024-00","data":{"id":"la-sdcos-00030-nrml-0024-00","text":"預設"}}
 {"id":"la-sdcos-00030-uniq-0024-00","data":{"id":"la-sdcos-00030-uniq-0024-00","text":"冷霜花舞"}}
 {"id":"la-sdcos-00030-uniq-0089-00","data":{"id":"la-sdcos-00030-uniq-0089-00","text":"甜美藍色夏威夷"}}
+{"id":"la-sdcos-00030-uniq-0125-00","data":{"id":"la-sdcos-00030-uniq-0125-00","text":"融雪"}}
 {"id":"la-sdcos-00031-cmmn-0000-00","data":{"id":"la-sdcos-00031-cmmn-0000-00","text":"夢幻水果糖"}}
 {"id":"la-sdcos-00031-cmmn-0001-00","data":{"id":"la-sdcos-00031-cmmn-0001-00","text":"樂園官方制服"}}
 {"id":"la-sdcos-00031-cmmn-0002-00","data":{"id":"la-sdcos-00031-cmmn-0002-00","text":"夢幻團隊T恤"}}
@@ -170,6 +173,7 @@
 {"id":"la-sdcos-00037-nrml-0030-00","data":{"id":"la-sdcos-00037-nrml-0030-00","text":"預設"}}
 {"id":"la-sdcos-00037-uniq-0030-00","data":{"id":"la-sdcos-00037-uniq-0030-00","text":"魅惑實驗室"}}
 {"id":"la-sdcos-00037-uniq-0086-00","data":{"id":"la-sdcos-00037-uniq-0086-00","text":"海濱幾何學"}}
+{"id":"la-sdcos-00037-uniq-0124-00","data":{"id":"la-sdcos-00037-uniq-0124-00","text":"甜蜜假期"}}
 {"id":"la-sdcos-00038-nrml-0031-00","data":{"id":"la-sdcos-00038-nrml-0031-00","text":"預設"}}
 {"id":"la-sdcos-00039-cmmn-0000-00","data":{"id":"la-sdcos-00039-cmmn-0000-00","text":"夢幻水果糖"}}
 {"id":"la-sdcos-00039-cmmn-0001-00","data":{"id":"la-sdcos-00039-cmmn-0001-00","text":"樂園官方制服"}}
@@ -247,6 +251,7 @@
 {"id":"la-sdcos-04003-nrml-0044-00","data":{"id":"la-sdcos-04003-nrml-0044-00","text":"預設"}}
 {"id":"la-sdcos-04003-uniq-0044-00","data":{"id":"la-sdcos-04003-uniq-0044-00","text":"觸手kimono"}}
 {"id":"la-sdcos-04003-uniq-0072-00","data":{"id":"la-sdcos-04003-uniq-0072-00","text":"海濱的黑白風采"}}
+{"id":"la-sdcos-04003-uniq-0122-00","data":{"id":"la-sdcos-04003-uniq-0122-00","text":"Winter White Fairy"}}
 {"id":"la-sdcos-04004-nrml-0045-00","data":{"id":"la-sdcos-04004-nrml-0045-00","text":"預設"}}
 {"id":"la-sdcos-04005-nrml-0046-00","data":{"id":"la-sdcos-04005-nrml-0046-00","text":"預設"}}
 {"id":"la-sdcos-04007-cmmn-0000-00","data":{"id":"la-sdcos-04007-cmmn-0000-00","text":"夢幻水果糖"}}
@@ -274,6 +279,7 @@
 {"id":"la-sdcos-04013-nrml-0052-00","data":{"id":"la-sdcos-04013-nrml-0052-00","text":"預設"}}
 {"id":"la-sdcos-04013-uniq-0052-00","data":{"id":"la-sdcos-04013-uniq-0052-00","text":"知識檔案"}}
 {"id":"la-sdcos-04013-uniq-0083-00","data":{"id":"la-sdcos-04013-uniq-0083-00","text":"哥德式浪漫"}}
+{"id":"la-sdcos-04013-uniq-0123-00","data":{"id":"la-sdcos-04013-uniq-0123-00","text":"Holly Jolly Gothmas"}}
 {"id":"la-sdcos-04014-cmmn-0000-00","data":{"id":"la-sdcos-04014-cmmn-0000-00","text":"夢幻水果糖"}}
 {"id":"la-sdcos-04014-cmmn-0001-00","data":{"id":"la-sdcos-04014-cmmn-0001-00","text":"樂園官方制服"}}
 {"id":"la-sdcos-04014-cmmn-0002-00","data":{"id":"la-sdcos-04014-cmmn-0002-00","text":"夢幻團隊T恤"}}

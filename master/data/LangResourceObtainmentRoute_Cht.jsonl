@@ -28,6 +28,8 @@
 {"id":"la-resource_obtainment_route-item-event_badge-marathon_event-normal-007-chapter-01","data":{"id":"la-resource_obtainment_route-item-event_badge-marathon_event-normal-007-chapter-01","text":"活動"}}
 {"id":"la-resource_obtainment_route-item-event_badge-marathon_event-normal-008-chapter-01","data":{"id":"la-resource_obtainment_route-item-event_badge-marathon_event-normal-008-chapter-01","text":"活動"}}
 {"id":"la-resource_obtainment_route-item-event_badge-marathon_event-normal-009-chapter-01","data":{"id":"la-resource_obtainment_route-item-event_badge-marathon_event-normal-009-chapter-01","text":"活動"}}
+{"id":"la-resource_obtainment_route-item-event_badge-marathon_event-normal-010-chapter-01","data":{"id":"la-resource_obtainment_route-item-event_badge-marathon_event-normal-010-chapter-01","text":"活動"}}
+{"id":"la-resource_obtainment_route-item-event_badge-marathon_event-normal-011-chapter-01","data":{"id":"la-resource_obtainment_route-item-event_badge-marathon_event-normal-011-chapter-01","text":"活動"}}
 {"id":"la-resource_obtainment_route-item-event_badge-marathon_event-relay-001-all","data":{"id":"la-resource_obtainment_route-item-event_badge-marathon_event-relay-001-all","text":"活動"}}
 {"id":"la-resource_obtainment_route-item-event_badge-marathon_event-relay-001-chapter-01","data":{"id":"la-resource_obtainment_route-item-event_badge-marathon_event-relay-001-chapter-01","text":"活動"}}
 {"id":"la-resource_obtainment_route-item-event_badge-marathon_event-relay-001-chapter-02","data":{"id":"la-resource_obtainment_route-item-event_badge-marathon_event-relay-001-chapter-02","text":"活動"}}
@@ -51,6 +53,7 @@
 {"id":"la-resource_obtainment_route-item-event_badge-marathon_event-relay-004-chapter-04","data":{"id":"la-resource_obtainment_route-item-event_badge-marathon_event-relay-004-chapter-04","text":"活動"}}
 {"id":"la-resource_obtainment_route-item-event_badge-marathon_event-relay-004-chapter-05","data":{"id":"la-resource_obtainment_route-item-event_badge-marathon_event-relay-004-chapter-05","text":"活動"}}
 {"id":"la-resource_obtainment_route-live","data":{"id":"la-resource_obtainment_route-live","text":"Live"}}
+{"id":"la-resource_obtainment_route-live_tower","data":{"id":"la-resource_obtainment_route-live_tower","text":"挑戰Live"}}
 {"id":"la-resource_obtainment_route-main_quest","data":{"id":"la-resource_obtainment_route-main_quest","text":"主線關卡"}}
 {"id":"la-resource_obtainment_route-membership","data":{"id":"la-resource_obtainment_route-membership","text":"會員資格"}}
 {"id":"la-resource_obtainment_route-mission","data":{"id":"la-resource_obtainment_route-mission","text":"任務"}}
@@ -60,6 +63,7 @@
 {"id":"la-resource_obtainment_route-present","data":{"id":"la-resource_obtainment_route-present","text":"禮物"}}
 {"id":"la-resource_obtainment_route-quest","data":{"id":"la-resource_obtainment_route-quest","text":"各種關卡"}}
 {"id":"la-resource_obtainment_route-rope","data":{"id":"la-resource_obtainment_route-rope","text":"嬉鬧操場\n（蹦蹦大跳繩）"}}
+{"id":"la-resource_obtainment_route-shogi","data":{"id":"la-resource_obtainment_route-shogi","text":"水花運動場\n（漂漂大亂鬥）"}}
 {"id":"la-resource_obtainment_route-shop","data":{"id":"la-resource_obtainment_route-shop","text":"商店"}}
 {"id":"la-resource_obtainment_route-splash_ball","data":{"id":"la-resource_obtainment_route-splash_ball","text":"水花運動場\n（水花飛球）"}}
 {"id":"la-resource_obtainment_route-treasure","data":{"id":"la-resource_obtainment_route-treasure","text":"寶箱"}}

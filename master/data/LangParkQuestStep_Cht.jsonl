@@ -83,6 +83,8 @@
 {"id":"la-quest-area-a01-28-1-3","data":{"id":"la-quest-area-a01-28-1-3","text":"新商品的提案順利嗎？在音波菈牡市場向Ina'nis＆Kiara問問看吧"}}
 {"id":"la-quest-area-a01-29-1-1","data":{"id":"la-quest-area-a01-29-1-1","text":"holoX似乎在暗中策劃著什麼。去看看情況吧！"}}
 {"id":"la-quest-area-a01-29-1-2","data":{"id":"la-quest-area-a01-29-1-2","text":"夜色追逐戰開始！暗夜決戰，正式展開！"}}
+{"id":"la-quest-area-a01-30-1-1","data":{"id":"la-quest-area-a01-30-1-1","text":"前往協奏花園的舞台，向{character}搭話吧！"}}
+{"id":"la-quest-area-a01-30-1-2","data":{"id":"la-quest-area-a01-30-1-2","text":"為盛大的開幕Live展開特訓！準備好後，與{character}對話吧！"}}
 {"id":"la-quest-area-a02-01-1-1","data":{"id":"la-quest-area-a02-01-1-1","text":"在想事情？與{character}聊聊吧"}}
 {"id":"la-quest-area-a02-01-1-2","data":{"id":"la-quest-area-a02-01-1-2","text":"一曲入魂！在Live遊玩25首樂曲吧"}}
 {"id":"la-quest-area-a02-01-1-3","data":{"id":"la-quest-area-a02-01-1-3","text":"想出了許多表演的點子！向在大廳的{character}搭話吧"}}
@@ -185,6 +187,8 @@
 {"id":"la-quest-area-a03-18-1-2","data":{"id":"la-quest-area-a03-18-1-2","text":"打造最佳特等席！與{character}一起升級瑪琳公主號吧"}}
 {"id":"la-quest-area-a03-19-1-1","data":{"id":"la-quest-area-a03-19-1-1","text":"用極品飲料增添色彩。與在瑪琳公主號的{character}會合吧"}}
 {"id":"la-quest-area-a03-19-1-2","data":{"id":"la-quest-area-a03-19-1-2","text":"讓海上特等席變得更豪華！與{character}一起強化瑪琳公主號吧"}}
+{"id":"la-quest-area-a03-20-1-1","data":{"id":"la-quest-area-a03-20-1-1","text":"holo成員正聚集在水花運動場。去看看情況吧！"}}
+{"id":"la-quest-area-a03-20-1-2","data":{"id":"la-quest-area-a03-20-1-2","text":"漂漂大亂鬥開始！落湯雞女王的寶座將落入誰手？！"}}
 {"id":"la-quest-chr-00001-1-1","data":{"id":"la-quest-chr-00001-1-1","text":"前往Live舞台吧"}}
 {"id":"la-quest-chr-00001-1-2","data":{"id":"la-quest-chr-00001-1-2","text":"溫暖的約會要開始了。趕快去找在樂園裡等待的{character}吧"}}
 {"id":"la-quest-chr-00001-1-3","data":{"id":"la-quest-chr-00001-1-3","text":"盡情遊玩後就去練習吧！與在Live舞台的{character}對話吧"}}
