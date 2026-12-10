@@ -1,0 +1,17 @@
+{
+  "currentVersion": "f3183ebf3941",
+  "files": {
+    "added": [],
+    "changed": [
+      {
+        "path": "master/export-manifest.json"
+      },
+      {
+        "path": "master/manifest.redacted.json"
+      }
+    ],
+    "removed": []
+  },
+  "previousVersion": "92db6503322b",
+  "schemaVersion": 2
+}
