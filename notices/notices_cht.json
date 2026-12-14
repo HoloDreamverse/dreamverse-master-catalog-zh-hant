@@ -44,17 +44,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-music-release-261201",
-     "title": "新增樂曲「HEADSHOT」！",
-     "type": 5,
-     "type_name": "music_update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/9c6d200e973291c347c1d09c8eff2eb14f13e1b8d96357ffed49a39f277c4381/index.html",
-     "banner_asset_id": "img_banner_full_music-release-m0726",
-     "start_time": 1796126400000,
-     "start_time_utc": "2026-12-01T12:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "全新小遊戲「漂漂大亂鬥」開幕！",
      "type": 3,
