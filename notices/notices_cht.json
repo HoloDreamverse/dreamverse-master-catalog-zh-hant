@@ -55,17 +55,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-mission-training_support-261205",
-     "title": "培育支援任務開始！",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/80926ab1d8771bccbfdb74dda43cce166662c5bbc37ea20704e4bf6ca6edcc9e/index.html",
-     "banner_asset_id": "img_banner_full_event-mission-training-support-261205",
-     "start_time": 1796436000000,
-     "start_time_utc": "2026-12-05T02:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "全新小遊戲「漂漂大亂鬥」開幕！",
      "type": 3,
@@ -107,17 +96,6 @@
      "banner_asset_id": "img_banner_full_shop-membership-261201",
      "start_time": 1796068800000,
      "start_time_utc": "2026-11-30T20:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-mission-shogi_celebration-261125",
-     "title": "漂漂大亂鬥開幕紀念任務開始！",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f971635ca0a92fbfc5ac276f7064396b2813a4a5982afaca8f4ec263a1c21a91/index.html",
-     "banner_asset_id": "img_banner_full_event-mission-shogi-celebration-261125",
-     "start_time": 1795572000000,
-     "start_time_utc": "2026-11-25T02:00:00Z",
      "external_url": ""
     },
     {
