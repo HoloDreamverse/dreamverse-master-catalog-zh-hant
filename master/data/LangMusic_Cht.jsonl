@@ -251,6 +251,7 @@
 {"id":"la-music_arranger-m0550","data":{"id":"la-music_arranger-m0550","text":"Dyolow, Gerald Liu"}}
 {"id":"la-music_arranger-m0551","data":{"id":"la-music_arranger-m0551","text":"DYES IWASAKI (FAKE TYPE.)"}}
 {"id":"la-music_arranger-m0552","data":{"id":"la-music_arranger-m0552","text":"Mellowcle"}}
+{"id":"la-music_arranger-m0553","data":{"id":"la-music_arranger-m0553","text":"THREEE"}}
 {"id":"la-music_arranger-m0726","data":{"id":"la-music_arranger-m0726","text":"TeddyLoid,MATZ"}}
 {"id":"la-music_arranger-m9999","data":{"id":"la-music_arranger-m9999","text":"Tomohiro Akiura"}}
 {"id":"la-music_arranger_ruby-m0001","data":{"id":"la-music_arranger_ruby-m0001","text":"TomohiroAkiura"}}
@@ -506,6 +507,7 @@
 {"id":"la-music_arranger_ruby-m0550","data":{"id":"la-music_arranger_ruby-m0550","text":"DyolowGeraldLiu"}}
 {"id":"la-music_arranger_ruby-m0551","data":{"id":"la-music_arranger_ruby-m0551","text":"DYESIWASAKI(FAKETYPE.)"}}
 {"id":"la-music_arranger_ruby-m0552","data":{"id":"la-music_arranger_ruby-m0552","text":"Mellowcle"}}
+{"id":"la-music_arranger_ruby-m0553","data":{"id":"la-music_arranger_ruby-m0553","text":"THREEE"}}
 {"id":"la-music_arranger_ruby-m0726","data":{"id":"la-music_arranger_ruby-m0726","text":"TeddyLoidMATZ"}}
 {"id":"la-music_arranger_ruby-m9999","data":{"id":"la-music_arranger_ruby-m9999","text":"TomohiroAkiura"}}
 {"id":"la-music_composer-m0001","data":{"id":"la-music_composer-m0001","text":"Ryota Nakano"}}
@@ -761,6 +763,7 @@
 {"id":"la-music_composer-m0550","data":{"id":"la-music_composer-m0550","text":"Dyolow, Gerald Liu"}}
 {"id":"la-music_composer-m0551","data":{"id":"la-music_composer-m0551","text":"FAKE TYPE."}}
 {"id":"la-music_composer-m0552","data":{"id":"la-music_composer-m0552","text":"Mellowcle"}}
+{"id":"la-music_composer-m0553","data":{"id":"la-music_composer-m0553","text":"THREEE"}}
 {"id":"la-music_composer-m0726","data":{"id":"la-music_composer-m0726","text":"TeddyLoid,MATZ"}}
 {"id":"la-music_composer-m9999","data":{"id":"la-music_composer-m9999","text":"Ryota Nakano"}}
 {"id":"la-music_composer_ruby-m0001","data":{"id":"la-music_composer_ruby-m0001","text":"RyotaNakano"}}
@@ -1016,6 +1019,7 @@
 {"id":"la-music_composer_ruby-m0550","data":{"id":"la-music_composer_ruby-m0550","text":"DyolowGeraldLiu"}}
 {"id":"la-music_composer_ruby-m0551","data":{"id":"la-music_composer_ruby-m0551","text":"FAKETYPE."}}
 {"id":"la-music_composer_ruby-m0552","data":{"id":"la-music_composer_ruby-m0552","text":"Mellowcle"}}
+{"id":"la-music_composer_ruby-m0553","data":{"id":"la-music_composer_ruby-m0553","text":"THREEE"}}
 {"id":"la-music_composer_ruby-m0726","data":{"id":"la-music_composer_ruby-m0726","text":"TeddyLoidMATZ"}}
 {"id":"la-music_composer_ruby-m9999","data":{"id":"la-music_composer_ruby-m9999","text":"RyotaNakano"}}
 {"id":"la-music_lock_description-m0009","data":{"id":"la-music_lock_description-m0009","text":"解鎖條件：通關「星街彗星」holo成員關卡"}}
@@ -1328,6 +1332,7 @@
 {"id":"la-music_lyricist-m0550","data":{"id":"la-music_lyricist-m0550","text":"Davidbeatt, Manutized"}}
 {"id":"la-music_lyricist-m0551","data":{"id":"la-music_lyricist-m0551","text":"TOPHAMHAT-KYO (FAKE TYPE.)"}}
 {"id":"la-music_lyricist-m0552","data":{"id":"la-music_lyricist-m0552","text":"Mellowcle"}}
+{"id":"la-music_lyricist-m0553","data":{"id":"la-music_lyricist-m0553","text":"THREEE"}}
 {"id":"la-music_lyricist-m0726","data":{"id":"la-music_lyricist-m0726","text":"TeddyLoid,Hakos Baelz"}}
 {"id":"la-music_lyricist-m9999","data":{"id":"la-music_lyricist-m9999","text":"Yoshifumi Kanamaru"}}
 {"id":"la-music_lyricist_ruby-m0001","data":{"id":"la-music_lyricist_ruby-m0001","text":"YoshifumiKanamaru"}}
@@ -1583,6 +1588,7 @@
 {"id":"la-music_lyricist_ruby-m0550","data":{"id":"la-music_lyricist_ruby-m0550","text":"DavidbeattManutized"}}
 {"id":"la-music_lyricist_ruby-m0551","data":{"id":"la-music_lyricist_ruby-m0551","text":"TOPHAMHAT-KYO(FAKETYPE.)"}}
 {"id":"la-music_lyricist_ruby-m0552","data":{"id":"la-music_lyricist_ruby-m0552","text":"Mellowcle"}}
+{"id":"la-music_lyricist_ruby-m0553","data":{"id":"la-music_lyricist_ruby-m0553","text":"THREEE"}}
 {"id":"la-music_lyricist_ruby-m0726","data":{"id":"la-music_lyricist_ruby-m0726","text":"TeddyLoidHakosBaelz"}}
 {"id":"la-music_lyricist_ruby-m9999","data":{"id":"la-music_lyricist_ruby-m9999","text":"YoshifumiKanamaru"}}
 {"id":"la-music_title-m0001","data":{"id":"la-music_title-m0001","text":"Shiny Smily Story (2022 ver.)"}}
@@ -1838,6 +1844,7 @@
 {"id":"la-music_title-m0550","data":{"id":"la-music_title-m0550","text":"Lucu Juga"}}
 {"id":"la-music_title-m0551","data":{"id":"la-music_title-m0551","text":"ENDLESS FES"}}
 {"id":"la-music_title-m0552","data":{"id":"la-music_title-m0552","text":"LOVE MISSION♡"}}
+{"id":"la-music_title-m0553","data":{"id":"la-music_title-m0553","text":"Heart＆Peace"}}
 {"id":"la-music_title-m0726","data":{"id":"la-music_title-m0726","text":"HEADSHOT"}}
 {"id":"la-music_title-m9999","data":{"id":"la-music_title-m9999","text":"Shiny Smily Story (2022 ver.)"}}
 {"id":"la-music_title_ruby-m0001","data":{"id":"la-music_title_ruby-m0001","text":"ShinySmilyStory(2022ver.)"}}
@@ -2093,6 +2100,7 @@
 {"id":"la-music_title_ruby-m0550","data":{"id":"la-music_title_ruby-m0550","text":"LucuJuga"}}
 {"id":"la-music_title_ruby-m0551","data":{"id":"la-music_title_ruby-m0551","text":"ENDLESSFES"}}
 {"id":"la-music_title_ruby-m0552","data":{"id":"la-music_title_ruby-m0552","text":"LOVEMISSION♡"}}
+{"id":"la-music_title_ruby-m0553","data":{"id":"la-music_title_ruby-m0553","text":"Heart＆Peace"}}
 {"id":"la-music_title_ruby-m0726","data":{"id":"la-music_title_ruby-m0726","text":"HEADSHOT"}}
 {"id":"la-music_title_ruby-m9999","data":{"id":"la-music_title_ruby-m9999","text":"ShinySmilyStory(2022ver.)"}}
 {"id":"la-singer_name-m0001","data":{"id":"la-singer_name-m0001","text":"hololive IDOL PROJECT"}}
@@ -2348,6 +2356,7 @@
 {"id":"la-singer_name-m0550","data":{"id":"la-singer_name-m0550","text":"Airani Iofifteen       "}}
 {"id":"la-singer_name-m0551","data":{"id":"la-singer_name-m0551","text":"Natsuiro Matsuri"}}
 {"id":"la-singer_name-m0552","data":{"id":"la-singer_name-m0552","text":"Vestia Zeta      "}}
+{"id":"la-singer_name-m0553","data":{"id":"la-singer_name-m0553","text":"Takane Lui"}}
 {"id":"la-singer_name-m0726","data":{"id":"la-singer_name-m0726","text":"Hakos Baelz"}}
 {"id":"la-singer_name-m9999","data":{"id":"la-singer_name-m9999","text":"hololive IDOL PROJECT"}}
 {"id":"la-singer_name_ruby-m0001","data":{"id":"la-singer_name_ruby-m0001","text":"hololiveIDOLPROJECT"}}
@@ -2603,5 +2612,6 @@
 {"id":"la-singer_name_ruby-m0550","data":{"id":"la-singer_name_ruby-m0550","text":"AiraniIofifteen"}}
 {"id":"la-singer_name_ruby-m0551","data":{"id":"la-singer_name_ruby-m0551","text":"NatsuiroMatsuri"}}
 {"id":"la-singer_name_ruby-m0552","data":{"id":"la-singer_name_ruby-m0552","text":"VestiaZeta"}}
+{"id":"la-singer_name_ruby-m0553","data":{"id":"la-singer_name_ruby-m0553","text":"TakaneLui"}}
 {"id":"la-singer_name_ruby-m0726","data":{"id":"la-singer_name_ruby-m0726","text":"HakosBaelz"}}
 {"id":"la-singer_name_ruby-m9999","data":{"id":"la-singer_name_ruby-m9999","text":"hololiveIDOLPROJECT"}}

@@ -1,0 +1,273 @@
+{
+  "currentVersion": "8e0305397f9a",
+  "files": {
+    "added": [],
+    "changed": [
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-03006_04012-to-03006",
+              "text": "Attention please\uff01\u5979\u8981\u8b93\u73fe\u5834\u9677\u5165\u4e00\u7247\u6df7\u4e82\u4e86\uff01"
+            },
+            "id": "la-text_cv-live_dial_chr-03006_04012-to-03006"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-sys_chr-03006_character-profile",
+              "text": "Attention please\uff01\u6211\u662fhololive ID2\u671f\u751f\uff0cPavolia Reine\uff01"
+            },
+            "id": "la-text_cv-sys_chr-03006_character-profile"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-sys_chr-03006_common-free-09",
+              "text": "Attention please\uff01"
+            },
+            "id": "la-text_cv-sys_chr-03006_common-free-09"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-sys_chr-03006_live-start-001",
+              "text": "Attention please\uff01\u6b61\u8fce\u4f86\u5230\u6211\u5011\u7684Live\uff01"
+            },
+            "id": "la-text_cv-sys_chr-03006_live-start-001"
+          }
+        ],
+        "path": "master/data/LangCharacterVoice_Cht.jsonl",
+        "removed": [
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-03006_04012-to-03006",
+              "text": "\u5927\u5bb6\u6ce8\u610f\uff5e\uff01\u5979\u8981\u8b93\u73fe\u5834\u9677\u5165\u4e00\u7247\u6df7\u4e82\u4e86\uff01"
+            },
+            "id": "la-text_cv-live_dial_chr-03006_04012-to-03006"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-sys_chr-03006_character-profile",
+              "text": "\u5404\u4f4d\u8acb\u6ce8\u610f\uff01\u6211\u662fhololive ID2\u671f\u751f\uff0cPavolia Reine\uff01"
+            },
+            "id": "la-text_cv-sys_chr-03006_character-profile"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-sys_chr-03006_common-free-09",
+              "text": "\u5927\u5bb6\u6ce8\u610f\uff01"
+            },
+            "id": "la-text_cv-sys_chr-03006_common-free-09"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-sys_chr-03006_live-start-001",
+              "text": "\u5927\u5bb6\u8acb\u770b\u9019\u908a\uff01\u6b61\u8fce\u4f86\u5230\u6211\u5011\u7684Live\uff01"
+            },
+            "id": "la-text_cv-sys_chr-03006_live-start-001"
+          }
+        ]
+      },
+      {
+        "added": [
+          {
+            "client_id": 23985092650051,
+            "data": {
+              "clientId": 23985092650051,
+              "text": "\u9ad8\u5206"
+            }
+          }
+        ],
+        "path": "master/data/LangClientCommon_Cht.jsonl",
+        "removed": [
+          {
+            "client_id": 23985092650051,
+            "data": {
+              "clientId": 23985092650051,
+              "text": "\u6700\u9ad8\u5f97\u5206"
+            }
+          }
+        ]
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-music_mv-m0553-mv-01-description"
+            },
+            "id": "la-music_mv-m0553-mv-01-description"
+          }
+        ],
+        "path": "master/data/LangMusicMv_Cht.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-music_arranger-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_arranger-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger_ruby-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_arranger_ruby-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_composer-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_composer-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_composer_ruby-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_composer_ruby-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_lyricist-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist_ruby-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_lyricist_ruby-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_title-m0553",
+              "text": "Heart\uff06Peace"
+            },
+            "id": "la-music_title-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_title_ruby-m0553",
+              "text": "Heart\uff06Peace"
+            },
+            "id": "la-music_title_ruby-m0553"
+          },
+          {
+            "data": {
+              "id": "la-singer_name-m0553",
+              "text": "Takane Lui"
+            },
+            "id": "la-singer_name-m0553"
+          },
+          {
+            "data": {
+              "id": "la-singer_name_ruby-m0553",
+              "text": "TakaneLui"
+            },
+            "id": "la-singer_name_ruby-m0553"
+          }
+        ],
+        "path": "master/data/LangMusic_Cht.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-park_talk-a02-game-photobooth-day-chat-36-03006",
+              "text": "\u8981\u958b\u59cb\u56c9\uff5eAttention please\u2606"
+            },
+            "id": "la-park_talk-a02-game-photobooth-day-chat-36-03006"
+          }
+        ],
+        "path": "master/data/LangParkTalk_Cht.jsonl",
+        "removed": [
+          {
+            "data": {
+              "id": "la-park_talk-a02-game-photobooth-day-chat-36-03006",
+              "text": "\u8981\u958b\u59cb\u56c9\uff5e\u5927\u5bb6\u8acb\u770b\u9019\u908a\u2606"
+            },
+            "id": "la-park_talk-a02-game-photobooth-day-chat-36-03006"
+          }
+        ]
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-tips-hint-marathon_mission-description-3",
+              "text": "\u6bcf\u9996\u6d3b\u52d5\u6307\u5b9a\u66f2\uff0c\u7686\u8a2d\u6709<color=#ff3bc8>\u4ee5\u671f\u9593\u9650\u5b9a\u5206\u6578\u9032\u884c\u7af6\u8cfd\u7684\u9ad8\u5206\u6392\u884c\u699c</color>\u5594\uff01\n\n\u5728\u6392\u884c\u699c\u4e2d\u53d6\u5f97\u540d\u6b21\uff0c\u5373\u53ef\u7372\u5f97\u6d3b\u52d5\u9650\u5b9a\u7a31\u865f\u5594\uff01\n\n\u203b\u8acb\u4f9d\u5e8f\u9ede\u9078\uff3b\u6d3b\u52d5\uff3d\u2192\uff3b\u6392\u540d\uff3d\u2192\uff3b\u9ad8\u5206\uff3d\u67e5\u770b\u8a73\u60c5\u3002"
+            },
+            "id": "la-tips-hint-marathon_mission-description-3"
+          },
+          {
+            "data": {
+              "id": "la-tips-hint-marathon_mission-description-5",
+              "text": "\u5584\u7528<color=#ff3bc8>\u6d3b\u52d5\u52a0\u6210</color>\uff0c\u7372\u5f97\u66f4\u591a\u6d3b\u52d5\u5fbd\u7ae0\u5427\uff01\n\n\u6d3b\u52d5\u52a0\u6210\u542b<color=#ff3bc8>\u7372\u5f97\u52a0\u6210\u6548\u679c</color>\uff0c\u53ef\u63d0\u5347\u904a\u73a9Live\u7372\u5f97\u7684\u6d3b\u52d5\u5fbd\u7ae0\u6578\u91cf\u5594\uff01\n\n\u7372\u5f97\u52a0\u6210\u52063\u7a2e\u5594\uff01\n\n\u25bc\u6210\u54e1\u52a0\u6210\n\u30fb\u7de8\u5165\u6307\u5b9a\u6210\u54e1\u6311\u6230Live\uff0c\u5373\u53ef\u63d0\u5347\u7372\u5f97\u91cf\n\n\u25bcholo\u6210\u54e1\u52a0\u6210\n\u30fb\u7de8\u5165\u6307\u5b9aholo\u6210\u54e1\u6311\u6230Live\uff0c\u5373\u53ef\u63d0\u5347\u7372\u5f97\u91cf\n\n\u25bc\u7dbb\u653e\u52a0\u6210\n\u30fb\u6311\u6230Live\u6642\u7684\u7372\u5f97\u91cf\uff0c\u5c07\u4f9d\u7de8\u5165\u6210\u54e1\u7684\u7dbb\u653e\u968e\u6bb5\u63d0\u5347\n\n\u6d3b\u52d5\u52a0\u6210\u4ea6\u53ef\u63d0\u5347\u904a\u73a9\u5c0f\u904a\u6232\u7372\u5f97\u7684\u6d3b\u52d5\u5fbd\u7ae0\u6578\u91cf\u5594\uff01\n\n\u25bc\u5c0f\u904a\u6232\u52a0\u6210\n\u30fb\u6311\u6230\u6307\u5b9a\u7684\u5c0f\u904a\u6232\uff0c\u5373\u53ef\u63d0\u5347\u7372\u5f97\u91cf\n\n\u25bc\u6210\u54e1\u52a0\u6210\n\u30fb\u6301\u6709\u6307\u5b9a\u6210\u54e1\uff0c\u5373\u53ef\u63d0\u5347\u7372\u5f97\u91cf\n\n\u203b\u8acb\u4f9d\u5e8f\u9ede\u9078\uff3b\u6d3b\u52d5\uff3d\u2192\uff3b\u6d3b\u52d5\u52a0\u6210\uff3d\u67e5\u770b\u8a73\u60c5\u3002"
+            },
+            "id": "la-tips-hint-marathon_mission-description-5"
+          },
+          {
+            "data": {
+              "id": "la-tips-hint-marathon_nomal-description-6",
+              "text": "\u6bcf\u9996\u6d3b\u52d5\u6307\u5b9a\u66f2\uff0c\u7686\u8a2d\u6709<color=#ff3bc8>\u4ee5\u671f\u9593\u9650\u5b9a\u5206\u6578\u9032\u884c\u7af6\u8cfd\u7684\u9ad8\u5206\u6392\u884c\u699c</color>\u5594\uff01\n\n\u5728\u6392\u884c\u699c\u4e2d\u53d6\u5f97\u540d\u6b21\uff0c\u5373\u53ef\u7372\u5f97\u6d3b\u52d5\u9650\u5b9a\u7a31\u865f\u5594\uff01\n\n\u203b\u6d3b\u52d5\u6307\u5b9a\u66f2\u7684\u6d3b\u52d5\u671f\u9593\u9650\u5b9a\u5206\u6578\u8207\u4e00\u822c\u5206\u6578\u5c07\u5404\u5225\u5132\u5b58\u3002\n\n\u203b\u8acb\u4f9d\u5e8f\u9ede\u9078\uff3b\u6d3b\u52d5\uff3d\u2192\uff3b\u6392\u540d\uff3d\u2192\uff3b\u9ad8\u5206\uff3d\u67e5\u770b\u8a73\u60c5\u3002"
+            },
+            "id": "la-tips-hint-marathon_nomal-description-6"
+          },
+          {
+            "data": {
+              "id": "la-tips-hint-marathon_relay-description-6",
+              "text": "\u6bcf\u500b\u7ae0\u7bc0\uff0c\u7686\u8a2d\u6709<color=#ff3bc8>\u4ee5\u671f\u9593\u9650\u5b9a\u5206\u6578\u9032\u884c\u7af6\u8cfd\u7684\u9ad8\u5206\u6392\u884c\u699c</color>\u5594\uff01\n\n\u5728\u6392\u884c\u699c\u4e2d\u53d6\u5f97\u540d\u6b21\uff0c\u5373\u53ef\u7372\u5f97\u6d3b\u52d5\u9650\u5b9a\u7a31\u865f\u5594\uff01\n\n\u6392\u884c\u699c\u7684\u6d3b\u52d5\u6307\u5b9a\u66f2\uff0c\u53ef\u65bc\u6a02\u66f2\u9078\u64c7\u756b\u9762\u67e5\u770b\u5594\uff01\n\n\u203b\u6d3b\u52d5\u6307\u5b9a\u66f2\u7684\u6d3b\u52d5\u671f\u9593\u9650\u5b9a\u5206\u6578\u8207\u4e00\u822c\u5206\u6578\u5c07\u5404\u5225\u5132\u5b58\u3002\n\n\u203b\u8acb\u4f9d\u5e8f\u9ede\u9078\uff3b\u6d3b\u52d5\uff3d\u2192\uff3b\u6392\u540d\uff3d\u2192\uff3b\u9ad8\u5206\uff3d\u67e5\u770b\u8a73\u60c5\u3002"
+            },
+            "id": "la-tips-hint-marathon_relay-description-6"
+          }
+        ],
+        "path": "master/data/LangTipsDetail_Cht.jsonl",
+        "removed": [
+          {
+            "data": {
+              "id": "la-tips-hint-marathon_mission-description-3",
+              "text": "\u6bcf\u9996\u6d3b\u52d5\u6307\u5b9a\u66f2\uff0c\u7686\u8a2d\u6709<color=#ff3bc8>\u4ee5\u671f\u9593\u9650\u5b9a\u5206\u6578\u9032\u884c\u7af6\u8cfd\u7684\u9ad8\u5206\u6392\u884c\u699c</color>\u5594\uff01\n\n\u5728\u6392\u884c\u699c\u4e2d\u53d6\u5f97\u540d\u6b21\uff0c\u5373\u53ef\u7372\u5f97\u6d3b\u52d5\u9650\u5b9a\u7a31\u865f\u5594\uff01\n\n\u203b\u8acb\u4f9d\u5e8f\u9ede\u9078\uff3b\u6d3b\u52d5\uff3d\u2192\uff3b\u6392\u884c\u699c\uff3d\u2192\uff3b\u9ad8\u5206\u6392\u884c\u699c\uff3d\u67e5\u770b\u8a73\u60c5\u3002"
+            },
+            "id": "la-tips-hint-marathon_mission-description-3"
+          },
+          {
+            "data": {
+              "id": "la-tips-hint-marathon_mission-description-5",
+              "text": "\u5584\u7528<color=#ff3bc8>\u6d3b\u52d5\u52a0\u6210</color>\uff0c\u7372\u5f97\u66f4\u591a\u6d3b\u52d5\u5fbd\u7ae0\u5427\uff01\n\n\u6d3b\u52d5\u52a0\u6210\u542b<color=#ff3bc8>\u7372\u5f97\u52a0\u6210\u6548\u679c</color>\uff0c\u53ef\u63d0\u5347\u904a\u73a9Live\u7372\u5f97\u7684\u6d3b\u52d5\u5fbd\u7ae0\u6578\u91cf\u5594\uff01\n\n\u7372\u5f97\u52a0\u6210\u52063\u7a2e\u5594\uff01\n\n\u25bc\u6210\u54e1\u52a0\u6210\n\u30fb\u7de8\u5165\u6307\u5b9a\u6210\u54e1\u6311\u6230Live\uff0c\u5373\u53ef\u63d0\u5347\u7372\u5f97\u91cf\n\n\u25bcholo\u6210\u54e1\u52a0\u6210\n\u7de8\u5165\u6307\u5b9aholo\u6210\u54e1\u6311\u6230Live\uff0c\u5373\u53ef\u63d0\u5347\u7372\u5f97\u91cf\n\n\u25bc\u7dbb\u653e\u52a0\u6210\n\u30fb\u6311\u6230Live\u6642\u7684\u7372\u5f97\u91cf\uff0c\u5c07\u4f9d\u7de8\u5165\u6210\u54e1\u7684\u7dbb\u653e\u968e\u6bb5\u63d0\u5347\n\n\u6d3b\u52d5\u52a0\u6210\u4ea6\u53ef\u63d0\u5347\u904a\u73a9\u5c0f\u904a\u6232\u7372\u5f97\u7684\u6d3b\u52d5\u5fbd\u7ae0\u6578\u91cf\u5594\uff01\n\n\u25bc\u5c0f\u904a\u6232\u52a0\u6210\n\u30fb\u6311\u6230\u6307\u5b9a\u7684\u5c0f\u904a\u6232\uff0c\u5373\u53ef\u63d0\u5347\u7372\u5f97\u91cf\n\n\u25bc\u6210\u54e1\u52a0\u6210\n\u30fb\u6301\u6709\u6307\u5b9a\u6210\u54e1\uff0c\u5373\u53ef\u63d0\u5347\u7372\u5f97\u91cf\n\n\u203b\u8acb\u4f9d\u5e8f\u9ede\u9078\uff3b\u6d3b\u52d5\uff3d\u2192\uff3b\u6d3b\u52d5\u52a0\u6210\uff3d\u67e5\u770b\u8a73\u60c5\u3002"
+            },
+            "id": "la-tips-hint-marathon_mission-description-5"
+          },
+          {
+            "data": {
+              "id": "la-tips-hint-marathon_nomal-description-6",
+              "text": "\u6bcf\u9996\u6d3b\u52d5\u6307\u5b9a\u66f2\uff0c\u7686\u8a2d\u6709<color=#ff3bc8>\u4ee5\u671f\u9593\u9650\u5b9a\u5206\u6578\u9032\u884c\u7af6\u8cfd\u7684\u9ad8\u5206\u6392\u884c\u699c</color>\u5594\uff01\n\n\u5728\u6392\u884c\u699c\u4e2d\u53d6\u5f97\u540d\u6b21\uff0c\u5373\u53ef\u7372\u5f97\u6d3b\u52d5\u9650\u5b9a\u7a31\u865f\u5594\uff01\n\n\u203b\u6d3b\u52d5\u6307\u5b9a\u66f2\u7684\u6d3b\u52d5\u671f\u9593\u9650\u5b9a\u5206\u6578\u8207\u4e00\u822c\u5206\u6578\u5c07\u5404\u5225\u5132\u5b58\u3002\n\n\u203b\u8acb\u4f9d\u5e8f\u9ede\u9078\uff3b\u6d3b\u52d5\uff3d\u2192\uff3b\u6392\u884c\u699c\uff3d\u2192\uff3b\u9ad8\u5206\u6392\u884c\u699c\uff3d\u67e5\u770b\u8a73\u60c5\u3002"
+            },
+            "id": "la-tips-hint-marathon_nomal-description-6"
+          },
+          {
+            "data": {
+              "id": "la-tips-hint-marathon_relay-description-6",
+              "text": "\u6bcf\u500b\u7ae0\u7bc0\uff0c\u7686\u8a2d\u6709<color=#ff3bc8>\u4ee5\u671f\u9593\u9650\u5b9a\u5206\u6578\u9032\u884c\u7af6\u8cfd\u7684\u9ad8\u5206\u6392\u884c\u699c</color>\u5594\uff01\n\n\u5728\u6392\u884c\u699c\u4e2d\u53d6\u5f97\u540d\u6b21\uff0c\u5373\u53ef\u7372\u5f97\u6d3b\u52d5\u9650\u5b9a\u7a31\u865f\u5594\uff01\n\n\u6392\u884c\u699c\u7684\u6d3b\u52d5\u6307\u5b9a\u66f2\uff0c\u53ef\u65bc\u6a02\u66f2\u9078\u64c7\u756b\u9762\u67e5\u770b\u5594\uff01\n\n\u203b\u6d3b\u52d5\u6307\u5b9a\u66f2\u7684\u6d3b\u52d5\u671f\u9593\u9650\u5b9a\u5206\u6578\u8207\u4e00\u822c\u5206\u6578\u5c07\u5404\u5225\u5132\u5b58\u3002\n\n\u203b\u8acb\u4f9d\u5e8f\u9ede\u9078\uff3b\u6d3b\u52d5\uff3d\u2192\uff3b\u6392\u884c\u699c\uff3d\u2192\uff3b\u9ad8\u5206\u6392\u884c\u699c\uff3d\u67e5\u770b\u8a73\u60c5\u3002"
+            },
+            "id": "la-tips-hint-marathon_relay-description-6"
+          }
+        ]
+      },
+      {
+        "path": "master/export-manifest.json"
+      },
+      {
+        "path": "master/manifest.redacted.json"
+      }
+    ],
+    "removed": []
+  },
+  "previousVersion": "c5d099e9ef3e",
+  "schemaVersion": 2
+}
