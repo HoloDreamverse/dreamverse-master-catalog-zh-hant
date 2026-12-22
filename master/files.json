@@ -338,8 +338,8 @@
       "sha256": "996312556f223eb3069a6988e6bc87b4f883b46e445e1e16eed4f76be4fea539"
     },
     "master/data/LangMusic_Cht.jsonl": {
-      "bytes": 259568,
-      "sha256": "13246e359885f3885150cc33da1ae499293b3de9910e158a6ac5a9aaf85dfc99"
+      "bytes": 260549,
+      "sha256": "49c89dd9559aa4a88fab7829855fb203ad60c8a682c5b956837ffcb05eb1ee33"
     },
     "master/data/LangParkAccessory_Cht.jsonl": {
       "bytes": 22498,
@@ -508,11 +508,11 @@
   },
   "generatedBy": "dreamverse-master-updater",
   "lang": "cht",
-  "masterVersion": "7597b3a1a8d52c1fd64f2e68f1a24f4ca671a14455ce5f6cd1d260685648cf02",
+  "masterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
   "notices": {
     "notices/notices_cht.json": {
-      "bytes": 18557,
-      "sha256": "a8490b289446cb661cea749e71fd7020037347b1f4ae883bc3ef8813bcf37fa4"
+      "bytes": 19029,
+      "sha256": "88f91e2f3926012d8248b76e895a9ee8dd3a8eb0aa34062badfdf63a399d7a16"
     }
   },
   "region": "jp",

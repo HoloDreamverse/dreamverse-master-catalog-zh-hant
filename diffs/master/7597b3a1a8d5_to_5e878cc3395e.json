@@ -1,0 +1,93 @@
+{
+  "currentVersion": "5e878cc3395e",
+  "files": {
+    "added": [],
+    "changed": [
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-music_arranger-m0727",
+              "text": "Ryuki Koike, Kazuki Kumagai"
+            },
+            "id": "la-music_arranger-m0727"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger_ruby-m0727",
+              "text": "RyukiKoikeKazukiKumagai"
+            },
+            "id": "la-music_arranger_ruby-m0727"
+          },
+          {
+            "data": {
+              "id": "la-music_composer-m0727",
+              "text": "Ryuki Koike"
+            },
+            "id": "la-music_composer-m0727"
+          },
+          {
+            "data": {
+              "id": "la-music_composer_ruby-m0727",
+              "text": "RyukiKoike"
+            },
+            "id": "la-music_composer_ruby-m0727"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist-m0727",
+              "text": "Ryuki Koike"
+            },
+            "id": "la-music_lyricist-m0727"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist_ruby-m0727",
+              "text": "RyukiKoike"
+            },
+            "id": "la-music_lyricist_ruby-m0727"
+          },
+          {
+            "data": {
+              "id": "la-music_title-m0727",
+              "text": "VOICE"
+            },
+            "id": "la-music_title-m0727"
+          },
+          {
+            "data": {
+              "id": "la-music_title_ruby-m0727",
+              "text": "VOICE"
+            },
+            "id": "la-music_title_ruby-m0727"
+          },
+          {
+            "data": {
+              "id": "la-singer_name-m0727",
+              "text": "Hakui Koyori"
+            },
+            "id": "la-singer_name-m0727"
+          },
+          {
+            "data": {
+              "id": "la-singer_name_ruby-m0727",
+              "text": "HakuiKoyori"
+            },
+            "id": "la-singer_name_ruby-m0727"
+          }
+        ],
+        "path": "master/data/LangMusic_Cht.jsonl",
+        "removed": []
+      },
+      {
+        "path": "master/export-manifest.json"
+      },
+      {
+        "path": "master/manifest.redacted.json"
+      }
+    ],
+    "removed": []
+  },
+  "previousVersion": "7597b3a1a8d5",
+  "schemaVersion": 2
+}

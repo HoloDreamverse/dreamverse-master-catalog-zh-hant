@@ -11,6 +11,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-music-release-261222",
+     "title": "新增樂曲「VOICE」！",
+     "type": 5,
+     "type_name": "music_update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/761220618ac20dc209cf4a380f650964c850d8ee7817a18e1efadde622951e9a/index.html",
+     "banner_asset_id": "img_banner_full_music-release-m0727",
+     "start_time": 1797940800000,
+     "start_time_utc": "2026-12-22T12:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-info-stream-152",
      "title": "holodori官方特別節目確定播出！",
      "type": 4,

@@ -1,6 +1,6 @@
 {
   "region": "jp",
-  "masterVersion": "7597b3a1a8d52c1fd64f2e68f1a24f4ca671a14455ce5f6cd1d260685648cf02",
+  "masterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
   "lang": "cht",
   "langOnly": true,
   "packCount": 126,
@@ -933,11 +933,11 @@
     },
     {
       "type": "LangMusic_Cht",
-      "fileName": "18ca1704ed968575921495446e3ae107a5c4da2cfcb79f975b76bff917eac1ad",
-      "rawPath": "18ca1704ed968575921495446e3ae107a5c4da2cfcb79f975b76bff917eac1ad",
+      "fileName": "b40d7cda9c9250b0351fe77f6af94040249b6cce19984ecdb6832535112efb98",
+      "rawPath": "b40d7cda9c9250b0351fe77f6af94040249b6cce19984ecdb6832535112efb98",
       "fileSize": 307200,
-      "rawSha256": "a77807cb4133edb7ea00569b470333fc70ae3bef01d7578f517de0991c86e9c6",
-      "rowCount": 2617,
+      "rawSha256": "2503caf505e47efa3ddb2686c8d4bab7c4f61bb0a68e82d0d39a9001dfd7d0aa",
+      "rowCount": 2627,
       "schemaFound": true,
       "output": "data/LangMusic_Cht.jsonl",
       "status": "ok"
