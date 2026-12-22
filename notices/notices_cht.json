@@ -11,6 +11,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-shop-membership-261222-pre",
+     "title": "【預告】新增會員資格「表情」！",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/5b7efc058ad10cae30614af657aa87f7ef1ef81439165adcaa61339b3300d459/index.html",
+     "banner_asset_id": "img_banner_full_shop-membership-270101",
+     "start_time": 1797904800000,
+     "start_time_utc": "2026-12-22T02:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261216",
      "title": "閃耀☆Illuminated Holiday轉蛋活動開始！",
      "type": 1,
