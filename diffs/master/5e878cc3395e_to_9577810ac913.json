@@ -1,0 +1,17 @@
+{
+  "currentVersion": "9577810ac913",
+  "files": {
+    "added": [],
+    "changed": [
+      {
+        "path": "master/export-manifest.json"
+      },
+      {
+        "path": "master/manifest.redacted.json"
+      }
+    ],
+    "removed": []
+  },
+  "previousVersion": "5e878cc3395e",
+  "schemaVersion": 2
+}

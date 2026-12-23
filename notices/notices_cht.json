@@ -11,6 +11,50 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-gacha-pickup-261226-pre",
+     "title": "【預告】唱歌跳舞♪Dreaming Idol轉蛋活動開始！",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/50a546ea2cc0914c9b2e3108780d742d1cf6e213d1401dddb8bf08edf73e2893/index.html",
+     "banner_asset_id": "img_banner_full_gacha-pickup-261226",
+     "start_time": 1798030800000,
+     "start_time_utc": "2026-12-23T13:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-marathon_event-normal-012-pre",
+     "title": "【預告】分數挑戰活動「喝采不止，繽紛的世界」開始！",
+     "type": 2,
+     "type_name": "event",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/33f1ba5bc86bb7c27a8d2e1ee183f165173713a65afc47d934590e85b51ea1ac/index.html",
+     "banner_asset_id": "img_banner_full_marathon_event-normal-012",
+     "start_time": 1798030800000,
+     "start_time_utc": "2026-12-23T13:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-live-update-261223-pre",
+     "title": "【預告】節奏遊戲重大更新！",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/c23a74626f56df89035d8bca558951ab7f92293eb066aa0a4cb65aadded12f6a/index.html",
+     "banner_asset_id": "img_banner_full_info-live-update-261225",
+     "start_time": 1798030800000,
+     "start_time_utc": "2026-12-23T13:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-maintenance-261223",
+     "title": "停機維護公告",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/099f18645c5b094a4fff440bd8f03c4535477bc7c3d492fbb00bf1623c1d24ea/index.html",
+     "banner_asset_id": "img_banner_full_maintenance-info",
+     "start_time": 1798030800000,
+     "start_time_utc": "2026-12-23T13:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-music-release-261222",
      "title": "新增樂曲「VOICE」！",
      "type": 5,
@@ -19,17 +63,6 @@
      "banner_asset_id": "img_banner_full_music-release-m0727",
      "start_time": 1797940800000,
      "start_time_utc": "2026-12-22T12:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-stream-152",
-     "title": "holodori官方特別節目確定播出！",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/cd033f3cfe493f0b8de5b65f753cbcbcb53881cb848de05622816c6409904219/index.html",
-     "banner_asset_id": "img_banner_full_info-stream-152",
-     "start_time": 1797937200000,
-     "start_time_utc": "2026-12-22T11:00:00Z",
      "external_url": ""
     },
     {
@@ -303,28 +336,6 @@
      "type_name": "information",
      "detail_url": "https://static.game-hololive-dreams.com/html/notice/5c8f62ddba665b707eea24daf8f65ec72cc1c5172673e8fe991b83e3e60ccb34/index.html",
      "banner_asset_id": "img_banner_full_shop-startdash-release",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-shop_pass-release",
-     "title": "Holo通行證等超值商品登場",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/64580ba8b5495ede71d827d54ca2679a7631b339c8b69ca49f4572fafd3cbfa5/index.html",
-     "banner_asset_id": "img_banner_full_hololive-pass-release",
-     "start_time": 1784772000000,
-     "start_time_utc": "2026-07-23T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-common-001",
-     "title": "holodori轉蛋活動開始",
-     "type": 1,
-     "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f220915e49cce3ad1f67228296d5ce7b34b88564b6e0667cb51550be29222475/index.html",
-     "banner_asset_id": "img_banner_full_gacha-common-001",
      "start_time": 1784685600000,
      "start_time_utc": "2026-07-22T02:00:00Z",
      "external_url": ""
