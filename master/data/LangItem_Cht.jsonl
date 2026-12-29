@@ -144,6 +144,8 @@
 {"id":"la-item-event_badge-marathon_event-normal-010-chapter-01-name","data":{"id":"la-item-event_badge-marathon_event-normal-010-chapter-01-name","text":"活動徽章"}}
 {"id":"la-item-event_badge-marathon_event-normal-011-chapter-01-description","data":{"id":"la-item-event_badge-marathon_event-normal-011-chapter-01-description","text":"可兌換活動兌換所道具的徽章。\n超過有效期限後，將自動轉換為holo金幣。"}}
 {"id":"la-item-event_badge-marathon_event-normal-011-chapter-01-name","data":{"id":"la-item-event_badge-marathon_event-normal-011-chapter-01-name","text":"活動徽章"}}
+{"id":"la-item-event_badge-marathon_event-normal-012-chapter-01-description","data":{"id":"la-item-event_badge-marathon_event-normal-012-chapter-01-description","text":"可兌換活動兌換所道具的徽章。\n超過有效期限後，將自動轉換為holo金幣。"}}
+{"id":"la-item-event_badge-marathon_event-normal-012-chapter-01-name","data":{"id":"la-item-event_badge-marathon_event-normal-012-chapter-01-name","text":"活動徽章"}}
 {"id":"la-item-event_badge-marathon_event-relay-001-all-description","data":{"id":"la-item-event_badge-marathon_event-relay-001-all-description","text":"可兌換活動兌換所（全部）道具的徽章。\n超過有效期限後，將自動轉換為holo金幣。"}}
 {"id":"la-item-event_badge-marathon_event-relay-001-all-name","data":{"id":"la-item-event_badge-marathon_event-relay-001-all-name","text":"活動徽章(全部)"}}
 {"id":"la-item-event_badge-marathon_event-relay-001-chapter-01-description","data":{"id":"la-item-event_badge-marathon_event-relay-001-chapter-01-description","text":"可兌換活動兌換所（Calliope）道具的徽章。\n超過有效期限後，將自動轉換為holo金幣。"}}
@@ -198,6 +200,8 @@
 {"id":"la-item-event_badge-marathon_event-relay-005-chapter-03-name","data":{"id":"la-item-event_badge-marathon_event-relay-005-chapter-03-name","text":"活動徽章（波爾卡）"}}
 {"id":"la-item-event_badge-marathon_event-relay-005-chapter-04-description","data":{"id":"la-item-event_badge-marathon_event-relay-005-chapter-04-description","text":"可兌換活動兌換所（莉莉華）道具的徽章。\n超過有效期限後，將自動轉換為Holo金幣。"}}
 {"id":"la-item-event_badge-marathon_event-relay-005-chapter-04-name","data":{"id":"la-item-event_badge-marathon_event-relay-005-chapter-04-name","text":"活動徽章（莉莉華）"}}
+{"id":"la-item-exchange-anniv_half_comingup-description","data":{"id":"la-item-exchange-anniv_half_comingup-description","text":"可兌換迎接半週年紀念兌換道具的道具。超過有效期限後，將自動轉換為Holo金幣。"}}
+{"id":"la-item-exchange-anniv_half_comingup-name","data":{"id":"la-item-exchange-anniv_half_comingup-name","text":"迎接半週年紀念蛋糕"}}
 {"id":"la-item-exchange-holomedal-description","data":{"id":"la-item-exchange-holomedal-description","text":"可於樂園商店兌換物品的道具。"}}
 {"id":"la-item-exchange-holomedal-name","data":{"id":"la-item-exchange-holomedal-name","text":"Holo獎牌"}}
 {"id":"la-item-facility-area_a01-000-cmn-description","data":{"id":"la-item-facility-area_a01-000-cmn-description","text":"用於建造與強化設施等用途的道具"}}
@@ -290,6 +294,12 @@
 {"id":"la-item-selectable_reward_box-item-card_limit_break-attribute_2-100-name","data":{"id":"la-item-selectable_reward_box-item-card_limit_break-attribute_2-100-name","text":"水晶禮盒M"}}
 {"id":"la-item-selectable_reward_box-item-card_limit_break-attribute_2-300-description","data":{"id":"la-item-selectable_reward_box-item-card_limit_break-attribute_2-300-description","text":"可兌換300個心愛水晶的道具。"}}
 {"id":"la-item-selectable_reward_box-item-card_limit_break-attribute_2-300-name","data":{"id":"la-item-selectable_reward_box-item-card_limit_break-attribute_2-300-name","text":"水晶禮盒L"}}
+{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_a-description","data":{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_a-description","text":"迎接半週年紀念！\n可獲得自選心愛會員獎牌的禮盒。"}}
+{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_a-name","data":{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_a-name","text":"會員獎牌禮盒A"}}
+{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_b-description","data":{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_b-description","text":"迎接半週年紀念！\n可獲得自選心愛會員獎牌的禮盒。"}}
+{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_b-name","data":{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_b-name","text":"會員獎牌禮盒B"}}
+{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_c-description","data":{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_c-description","text":"迎接半週年紀念！\n可獲得自選心愛會員獎牌的禮盒。"}}
+{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_c-name","data":{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_c-name","text":"會員獎牌禮盒C"}}
 {"id":"la-item-selectable_reward_membership_medal","data":{"id":"la-item-selectable_reward_membership_medal","text":"發布紀念禮物"}}
 {"id":"la-item-selectable_reward_membership_medal-description","data":{"id":"la-item-selectable_reward_membership_medal-description","text":"可獲得自選心愛會員獎牌的禮盒。"}}
 {"id":"la-item-skill_tree_allmember-1-description","data":{"id":"la-item-skill_tree_allmember-1-description","text":"用於解鎖Holo成員面板欄位的道具。"}}

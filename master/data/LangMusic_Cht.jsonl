@@ -215,6 +215,10 @@
 {"id":"la-music_arranger-m0376","data":{"id":"la-music_arranger-m0376","text":"TOKOTOKO"}}
 {"id":"la-music_arranger-m0377","data":{"id":"la-music_arranger-m0377","text":"RISH"}}
 {"id":"la-music_arranger-m0378","data":{"id":"la-music_arranger-m0378","text":"yuzen（Hifumi,inc.）"}}
+{"id":"la-music_arranger-m0379","data":{"id":"la-music_arranger-m0379","text":"Junichi Sato（fhána）"}}
+{"id":"la-music_arranger-m0380","data":{"id":"la-music_arranger-m0380","text":"ao-WiFi"}}
+{"id":"la-music_arranger-m0381","data":{"id":"la-music_arranger-m0381","text":"Chiaki Natsume"}}
+{"id":"la-music_arranger-m0382","data":{"id":"la-music_arranger-m0382","text":"Kentaro Sonoda"}}
 {"id":"la-music_arranger-m0383","data":{"id":"la-music_arranger-m0383","text":"Kosuke Konno（Core Creative）"}}
 {"id":"la-music_arranger-m0384","data":{"id":"la-music_arranger-m0384","text":"Maro Miyakawa"}}
 {"id":"la-music_arranger-m0385","data":{"id":"la-music_arranger-m0385","text":"Diz"}}
@@ -472,6 +476,10 @@
 {"id":"la-music_arranger_ruby-m0376","data":{"id":"la-music_arranger_ruby-m0376","text":"TOKOTOKO"}}
 {"id":"la-music_arranger_ruby-m0377","data":{"id":"la-music_arranger_ruby-m0377","text":"RISH"}}
 {"id":"la-music_arranger_ruby-m0378","data":{"id":"la-music_arranger_ruby-m0378","text":"yuzen（Hifumiinc.）"}}
+{"id":"la-music_arranger_ruby-m0379","data":{"id":"la-music_arranger_ruby-m0379","text":"JunichiSato（fhána）"}}
+{"id":"la-music_arranger_ruby-m0380","data":{"id":"la-music_arranger_ruby-m0380","text":"ao-WiFi"}}
+{"id":"la-music_arranger_ruby-m0381","data":{"id":"la-music_arranger_ruby-m0381","text":"ChiakiNatsume"}}
+{"id":"la-music_arranger_ruby-m0382","data":{"id":"la-music_arranger_ruby-m0382","text":"KentaroSonoda"}}
 {"id":"la-music_arranger_ruby-m0383","data":{"id":"la-music_arranger_ruby-m0383","text":"KosukeKonno（CoreCreative）"}}
 {"id":"la-music_arranger_ruby-m0384","data":{"id":"la-music_arranger_ruby-m0384","text":"MaroMiyakawa"}}
 {"id":"la-music_arranger_ruby-m0385","data":{"id":"la-music_arranger_ruby-m0385","text":"Diz"}}
@@ -729,6 +737,10 @@
 {"id":"la-music_composer-m0376","data":{"id":"la-music_composer-m0376","text":"TOKOTOKO"}}
 {"id":"la-music_composer-m0377","data":{"id":"la-music_composer-m0377","text":"RISH"}}
 {"id":"la-music_composer-m0378","data":{"id":"la-music_composer-m0378","text":"yuzen（Hifumi,inc.）"}}
+{"id":"la-music_composer-m0379","data":{"id":"la-music_composer-m0379","text":"Junichi Sato（fhána）"}}
+{"id":"la-music_composer-m0380","data":{"id":"la-music_composer-m0380","text":"ao-WiFi"}}
+{"id":"la-music_composer-m0381","data":{"id":"la-music_composer-m0381","text":"Chiaki Natsume"}}
+{"id":"la-music_composer-m0382","data":{"id":"la-music_composer-m0382","text":"Kentaro Sonoda"}}
 {"id":"la-music_composer-m0383","data":{"id":"la-music_composer-m0383","text":"Kosuke Konno（Core Creative）"}}
 {"id":"la-music_composer-m0384","data":{"id":"la-music_composer-m0384","text":"Maro Miyakawa"}}
 {"id":"la-music_composer-m0385","data":{"id":"la-music_composer-m0385","text":"Diz"}}
@@ -986,6 +998,10 @@
 {"id":"la-music_composer_ruby-m0376","data":{"id":"la-music_composer_ruby-m0376","text":"TOKOTOKO"}}
 {"id":"la-music_composer_ruby-m0377","data":{"id":"la-music_composer_ruby-m0377","text":"RISH"}}
 {"id":"la-music_composer_ruby-m0378","data":{"id":"la-music_composer_ruby-m0378","text":"yuzen（Hifumiinc.）"}}
+{"id":"la-music_composer_ruby-m0379","data":{"id":"la-music_composer_ruby-m0379","text":"JunichiSato（fhána）"}}
+{"id":"la-music_composer_ruby-m0380","data":{"id":"la-music_composer_ruby-m0380","text":"ao-WiFi"}}
+{"id":"la-music_composer_ruby-m0381","data":{"id":"la-music_composer_ruby-m0381","text":"ChiakiNatsume"}}
+{"id":"la-music_composer_ruby-m0382","data":{"id":"la-music_composer_ruby-m0382","text":"KentaroSonoda"}}
 {"id":"la-music_composer_ruby-m0383","data":{"id":"la-music_composer_ruby-m0383","text":"KosukeKonno（CoreCreative）"}}
 {"id":"la-music_composer_ruby-m0384","data":{"id":"la-music_composer_ruby-m0384","text":"MaroMiyakawa"}}
 {"id":"la-music_composer_ruby-m0385","data":{"id":"la-music_composer_ruby-m0385","text":"Diz"}}
@@ -1300,6 +1316,10 @@
 {"id":"la-music_lyricist-m0376","data":{"id":"la-music_lyricist-m0376","text":"TOKOTOKO"}}
 {"id":"la-music_lyricist-m0377","data":{"id":"la-music_lyricist-m0377","text":"RISH"}}
 {"id":"la-music_lyricist-m0378","data":{"id":"la-music_lyricist-m0378","text":"Sakurazawa Hikaru（Hifumi,inc.）、Saitou Dai（Hifumi,inc.）"}}
+{"id":"la-music_lyricist-m0379","data":{"id":"la-music_lyricist-m0379","text":"nonoc"}}
+{"id":"la-music_lyricist-m0380","data":{"id":"la-music_lyricist-m0380","text":"ao-WiFi"}}
+{"id":"la-music_lyricist-m0381","data":{"id":"la-music_lyricist-m0381","text":"Chiaki Natsume"}}
+{"id":"la-music_lyricist-m0382","data":{"id":"la-music_lyricist-m0382","text":"Kentaro Sonoda"}}
 {"id":"la-music_lyricist-m0383","data":{"id":"la-music_lyricist-m0383","text":"Kosuke Konno（Core Creative）"}}
 {"id":"la-music_lyricist-m0384","data":{"id":"la-music_lyricist-m0384","text":"SARAH"}}
 {"id":"la-music_lyricist-m0385","data":{"id":"la-music_lyricist-m0385","text":"Diz"}}
@@ -1557,6 +1577,10 @@
 {"id":"la-music_lyricist_ruby-m0376","data":{"id":"la-music_lyricist_ruby-m0376","text":"TOKOTOKO"}}
 {"id":"la-music_lyricist_ruby-m0377","data":{"id":"la-music_lyricist_ruby-m0377","text":"RISH"}}
 {"id":"la-music_lyricist_ruby-m0378","data":{"id":"la-music_lyricist_ruby-m0378","text":"SakurazawaHikaru（Hifumiinc.）、SaitouDai（Hifumiinc.）"}}
+{"id":"la-music_lyricist_ruby-m0379","data":{"id":"la-music_lyricist_ruby-m0379","text":"nonoc"}}
+{"id":"la-music_lyricist_ruby-m0380","data":{"id":"la-music_lyricist_ruby-m0380","text":"ao-WiFi"}}
+{"id":"la-music_lyricist_ruby-m0381","data":{"id":"la-music_lyricist_ruby-m0381","text":"ChiakiNatsume"}}
+{"id":"la-music_lyricist_ruby-m0382","data":{"id":"la-music_lyricist_ruby-m0382","text":"KentaroSonoda"}}
 {"id":"la-music_lyricist_ruby-m0383","data":{"id":"la-music_lyricist_ruby-m0383","text":"KosukeKonno（CoreCreative）"}}
 {"id":"la-music_lyricist_ruby-m0384","data":{"id":"la-music_lyricist_ruby-m0384","text":"SARAH"}}
 {"id":"la-music_lyricist_ruby-m0385","data":{"id":"la-music_lyricist_ruby-m0385","text":"Diz"}}
@@ -1814,6 +1838,10 @@
 {"id":"la-music_title-m0376","data":{"id":"la-music_title-m0376","text":"KONKON Beats"}}
 {"id":"la-music_title-m0377","data":{"id":"la-music_title-m0377","text":"Round and Round and CircLuna"}}
 {"id":"la-music_title-m0378","data":{"id":"la-music_title-m0378","text":"NEW[zom]BIE!!"}}
+{"id":"la-music_title-m0379","data":{"id":"la-music_title-m0379","text":"Floriography"}}
+{"id":"la-music_title-m0380","data":{"id":"la-music_title-m0380","text":"Dancing Reed"}}
+{"id":"la-music_title-m0381","data":{"id":"la-music_title-m0381","text":"Felicia"}}
+{"id":"la-music_title-m0382","data":{"id":"la-music_title-m0382","text":"Mahou Shoujo☆Magical GOZARU"}}
 {"id":"la-music_title-m0383","data":{"id":"la-music_title-m0383","text":"slight fever"}}
 {"id":"la-music_title-m0384","data":{"id":"la-music_title-m0384","text":"Dear You, A Love Song Just for You!"}}
 {"id":"la-music_title-m0385","data":{"id":"la-music_title-m0385","text":"Burning hope"}}
@@ -2071,6 +2099,10 @@
 {"id":"la-music_title_ruby-m0376","data":{"id":"la-music_title_ruby-m0376","text":"KONKONBeats"}}
 {"id":"la-music_title_ruby-m0377","data":{"id":"la-music_title_ruby-m0377","text":"RoundandRoundandCircLuna"}}
 {"id":"la-music_title_ruby-m0378","data":{"id":"la-music_title_ruby-m0378","text":"NEW[zom]BIE!!"}}
+{"id":"la-music_title_ruby-m0379","data":{"id":"la-music_title_ruby-m0379","text":"Floriography"}}
+{"id":"la-music_title_ruby-m0380","data":{"id":"la-music_title_ruby-m0380","text":"DancingReed"}}
+{"id":"la-music_title_ruby-m0381","data":{"id":"la-music_title_ruby-m0381","text":"Felicia"}}
+{"id":"la-music_title_ruby-m0382","data":{"id":"la-music_title_ruby-m0382","text":"MahouShoujo☆MagicalGOZARU"}}
 {"id":"la-music_title_ruby-m0383","data":{"id":"la-music_title_ruby-m0383","text":"slightfever"}}
 {"id":"la-music_title_ruby-m0384","data":{"id":"la-music_title_ruby-m0384","text":"DearYouALoveSongJustforYou!"}}
 {"id":"la-music_title_ruby-m0385","data":{"id":"la-music_title_ruby-m0385","text":"Burninghope"}}
@@ -2328,6 +2360,10 @@
 {"id":"la-singer_name-m0376","data":{"id":"la-singer_name-m0376","text":"Shirakami Fubuki"}}
 {"id":"la-singer_name-m0377","data":{"id":"la-singer_name-m0377","text":"Himemori Luna"}}
 {"id":"la-singer_name-m0378","data":{"id":"la-singer_name-m0378","text":"Kureiji Ollie"}}
+{"id":"la-singer_name-m0379","data":{"id":"la-singer_name-m0379","text":"Tokino Sora, AZKi, Kazama Iroha"}}
+{"id":"la-singer_name-m0380","data":{"id":"la-singer_name-m0380","text":"Tokino Sora"}}
+{"id":"la-singer_name-m0381","data":{"id":"la-singer_name-m0381","text":"AZKi"}}
+{"id":"la-singer_name-m0382","data":{"id":"la-singer_name-m0382","text":"Kazama Iroha"}}
 {"id":"la-singer_name-m0383","data":{"id":"la-singer_name-m0383","text":"Robocosan"}}
 {"id":"la-singer_name-m0384","data":{"id":"la-singer_name-m0384","text":"Momosuzu Nene"}}
 {"id":"la-singer_name-m0385","data":{"id":"la-singer_name-m0385","text":"IRyS"}}
@@ -2585,6 +2621,10 @@
 {"id":"la-singer_name_ruby-m0376","data":{"id":"la-singer_name_ruby-m0376","text":"ShirakamiFubuki"}}
 {"id":"la-singer_name_ruby-m0377","data":{"id":"la-singer_name_ruby-m0377","text":"HimemoriLuna"}}
 {"id":"la-singer_name_ruby-m0378","data":{"id":"la-singer_name_ruby-m0378","text":"KureijiOllie"}}
+{"id":"la-singer_name_ruby-m0379","data":{"id":"la-singer_name_ruby-m0379","text":"TokinoSoraAZKiKazamaIroha"}}
+{"id":"la-singer_name_ruby-m0380","data":{"id":"la-singer_name_ruby-m0380","text":"TokinoSora"}}
+{"id":"la-singer_name_ruby-m0381","data":{"id":"la-singer_name_ruby-m0381","text":"AZKi"}}
+{"id":"la-singer_name_ruby-m0382","data":{"id":"la-singer_name_ruby-m0382","text":"KazamaIroha"}}
 {"id":"la-singer_name_ruby-m0383","data":{"id":"la-singer_name_ruby-m0383","text":"Robocosan"}}
 {"id":"la-singer_name_ruby-m0384","data":{"id":"la-singer_name_ruby-m0384","text":"MomosuzuNene"}}
 {"id":"la-singer_name_ruby-m0385","data":{"id":"la-singer_name_ruby-m0385","text":"IRyS"}}

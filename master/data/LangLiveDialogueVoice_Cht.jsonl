@@ -1,3 +1,4 @@
+{"id":"la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_myself","data":{"id":"la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_myself","text":"【攜手奔向夢想 空】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-00002_00002-5-uniq-0104-00_myself","data":{"id":"la-name_cv-live_dial_chr-00002_00002-5-uniq-0104-00_myself","text":"【與規格頂級的我在紅葉中的約會 蘿蔔子】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-00004_00004-5-uniq-0081-00_myself","data":{"id":"la-name_cv-live_dial_chr-00004_00004-5-uniq-0081-00_myself","text":"【向陽處的神祕搖曳 亞綺】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-00006_00006-5-uniq-0074-00_myself","data":{"id":"la-name_cv-live_dial_chr-00006_00006-5-uniq-0074-00_myself","text":"【於海濱綻放的twinkle 吹雪】SP技能"}}
@@ -5,6 +6,7 @@
 {"id":"la-name_cv-live_dial_chr-00010_00010-5-uniq-0069-00_myself","data":{"id":"la-name_cv-live_dial_chr-00010_00010-5-uniq-0069-00_myself","text":"【鬼神流．漂浮渡假村 綾目】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-00012_00012-5-uniq-0062-00_myself","data":{"id":"la-name_cv-live_dial_chr-00012_00012-5-uniq-0062-00_myself","text":"【Energetic水花！ 昴】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself","data":{"id":"la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself","text":"【迴轉☆Ducky Merry-Go-Round 昴】SP技能"}}
+{"id":"la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_myself","data":{"id":"la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_myself","text":"【令人心醉的輸心歌姬 AZKi】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-00014_00014-5-uniq-0075-00_myself","data":{"id":"la-name_cv-live_dial_chr-00014_00014-5-uniq-0075-00_myself","text":"【在夏日小憩的Wolf Heart 澪】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-00015_00015-5-uniq-0067-00_myself","data":{"id":"la-name_cv-live_dial_chr-00015_00015-5-uniq-0067-00_myself","text":"【在海灘上炸裂的閃耀射擊！ 巫女】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-00015_00015-5-uniq-0120-00_myself","data":{"id":"la-name_cv-live_dial_chr-00015_00015-5-uniq-0120-00_myself","text":"【菁英聖誕老人來啦！ 巫女】SP技能"}}
@@ -29,6 +31,7 @@
 {"id":"la-name_cv-live_dial_chr-00036_00036-5-uniq-0078-00_myself","data":{"id":"la-name_cv-live_dial_chr-00036_00036-5-uniq-0078-00_myself","text":"【享受療癒海浪聲的幹練幹部 琉依】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-00037_00037-5-uniq-0086-00_myself","data":{"id":"la-name_cv-live_dial_chr-00037_00037-5-uniq-0086-00_myself","text":"【回首剎那的aventure 小夜璃】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-00037_00037-5-uniq-0124-00_myself","data":{"id":"la-name_cv-live_dial_chr-00037_00037-5-uniq-0124-00_myself","text":"【頭腦靈活的博士與迷戀派對 小夜璃】SP技能"}}
+{"id":"la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_myself","data":{"id":"la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_myself","text":"【傳達笑意的繽紛舞步 伊呂波】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-03001_03001-5-uniq-0114-00_myself","data":{"id":"la-name_cv-live_dial_chr-03001_03001-5-uniq-0114-00_myself","text":"【帶著朦朧睡意梳妝打扮 Risu】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-03002_03002-5-uniq-0113-00_myself","data":{"id":"la-name_cv-live_dial_chr-03002_03002-5-uniq-0113-00_myself","text":"【繁星閃耀之夜的悠閒沐浴時光 Moona】SP技能"}}
 {"id":"la-name_cv-live_dial_chr-03003_03003-5-uniq-0115-00_myself","data":{"id":"la-name_cv-live_dial_chr-03003_03003-5-uniq-0115-00_myself","text":"【暖陽下的溫柔微笑 Iofi】SP技能"}}
@@ -60,6 +63,10 @@
 {"id":"la-name_live_dial_voice_card_00001-5-uniq-0000-00_00001-to-00015","data":{"id":"la-name_live_dial_voice_card_00001-5-uniq-0000-00_00001-to-00015","text":"【一心描繪的彩虹之歌 空】空&巫女"}}
 {"id":"la-name_live_dial_voice_card_00001-5-uniq-0000-00_00001-to-00018","data":{"id":"la-name_live_dial_voice_card_00001-5-uniq-0000-00_00001-to-00018","text":"【一心描繪的彩虹之歌 空】空&彗星"}}
 {"id":"la-name_live_dial_voice_card_00001-5-uniq-0000-00_myself","data":{"id":"la-name_live_dial_voice_card_00001-5-uniq-0000-00_myself","text":"【一心描繪的彩虹之歌 空】 SP技能"}}
+{"id":"la-name_live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00013","data":{"id":"la-name_live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00013","text":"【攜手奔向夢想 空】空&AZKi"}}
+{"id":"la-name_live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00039","data":{"id":"la-name_live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00039","text":"【攜手奔向夢想 空】空&伊呂波"}}
+{"id":"la-name_live_dial_voice_card_00001-5-uniq-0101-00_00013-to-00001","data":{"id":"la-name_live_dial_voice_card_00001-5-uniq-0101-00_00013-to-00001","text":"【攜手奔向夢想 空】AZKi&空"}}
+{"id":"la-name_live_dial_voice_card_00001-5-uniq-0101-00_00039-to-00001","data":{"id":"la-name_live_dial_voice_card_00001-5-uniq-0101-00_00039-to-00001","text":"【攜手奔向夢想 空】伊呂波&空"}}
 {"id":"la-name_live_dial_voice_card_00002-5-uniq-0001-00_00002-to-00001","data":{"id":"la-name_live_dial_voice_card_00002-5-uniq-0001-00_00002-to-00001","text":"【高性能的勝利手勢 蘿蔔子】蘿蔔子&空"}}
 {"id":"la-name_live_dial_voice_card_00002-5-uniq-0001-00_00002-to-00013","data":{"id":"la-name_live_dial_voice_card_00002-5-uniq-0001-00_00002-to-00013","text":"【高性能的勝利手勢 蘿蔔子】蘿蔔子&AZKi"}}
 {"id":"la-name_live_dial_voice_card_00002-5-uniq-0001-00_00002-to-00015","data":{"id":"la-name_live_dial_voice_card_00002-5-uniq-0001-00_00002-to-00015","text":"【高性能的勝利手勢 蘿蔔子】蘿蔔子&巫女"}}
@@ -152,6 +159,10 @@
 {"id":"la-name_live_dial_voice_card_00013-5-uniq-0002-00_00013-to-00015","data":{"id":"la-name_live_dial_voice_card_00013-5-uniq-0002-00_00013-to-00015","text":"【盛開綻放的專情之花 AZKi】AZKi&巫女"}}
 {"id":"la-name_live_dial_voice_card_00013-5-uniq-0002-00_00013-to-00018","data":{"id":"la-name_live_dial_voice_card_00013-5-uniq-0002-00_00013-to-00018","text":"【盛開綻放的專情之花 AZKi】AZKi&彗星"}}
 {"id":"la-name_live_dial_voice_card_00013-5-uniq-0002-00_myself","data":{"id":"la-name_live_dial_voice_card_00013-5-uniq-0002-00_myself","text":"【盛開綻放的專情之花 AZKi】 SP技能"}}
+{"id":"la-name_live_dial_voice_card_00013-5-uniq-0102-00_00001-to-00013","data":{"id":"la-name_live_dial_voice_card_00013-5-uniq-0102-00_00001-to-00013","text":"【令人心醉的輸心歌姬 AZKi】空&AZKi"}}
+{"id":"la-name_live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00001","data":{"id":"la-name_live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00001","text":"【令人心醉的輸心歌姬 AZKi】AZKi&空"}}
+{"id":"la-name_live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00039","data":{"id":"la-name_live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00039","text":"【令人心醉的輸心歌姬 AZKi】AZKi&伊呂波"}}
+{"id":"la-name_live_dial_voice_card_00013-5-uniq-0102-00_00039-to-00013","data":{"id":"la-name_live_dial_voice_card_00013-5-uniq-0102-00_00039-to-00013","text":"【令人心醉的輸心歌姬 AZKi】伊呂波&AZKi"}}
 {"id":"la-name_live_dial_voice_card_00014-5-uniq-0013-00_00014-to-00006","data":{"id":"la-name_live_dial_voice_card_00014-5-uniq-0013-00_00014-to-00006","text":"【放鬆沉醉的nightscape 澪】澪&吹雪"}}
 {"id":"la-name_live_dial_voice_card_00014-5-uniq-0013-00_00014-to-00016","data":{"id":"la-name_live_dial_voice_card_00014-5-uniq-0013-00_00014-to-00016","text":"【放鬆沉醉的nightscape 澪】澪&小粥"}}
 {"id":"la-name_live_dial_voice_card_00014-5-uniq-0013-00_00014-to-00017","data":{"id":"la-name_live_dial_voice_card_00014-5-uniq-0013-00_00014-to-00017","text":"【放鬆沉醉的nightscape 澪】澪&沁音"}}
@@ -401,6 +412,10 @@
 {"id":"la-name_live_dial_voice_card_00039-5-uniq-0032-00_00039-to-00036","data":{"id":"la-name_live_dial_voice_card_00039-5-uniq-0032-00_00039-to-00036","text":"【竹林鏗鏘！一刀兩斷 伊呂波】伊呂波&琉依"}}
 {"id":"la-name_live_dial_voice_card_00039-5-uniq-0032-00_00039-to-00037","data":{"id":"la-name_live_dial_voice_card_00039-5-uniq-0032-00_00039-to-00037","text":"【竹林鏗鏘！一刀兩斷 伊呂波】伊呂波&小夜璃"}}
 {"id":"la-name_live_dial_voice_card_00039-5-uniq-0032-00_myself","data":{"id":"la-name_live_dial_voice_card_00039-5-uniq-0032-00_myself","text":"【竹林鏗鏘！一刀兩斷 伊呂波】 SP技能"}}
+{"id":"la-name_live_dial_voice_card_00039-5-uniq-0103-00_00001-to-00039","data":{"id":"la-name_live_dial_voice_card_00039-5-uniq-0103-00_00001-to-00039","text":"【傳達笑意的繽紛舞步 伊呂波】空&伊呂波"}}
+{"id":"la-name_live_dial_voice_card_00039-5-uniq-0103-00_00013-to-00039","data":{"id":"la-name_live_dial_voice_card_00039-5-uniq-0103-00_00013-to-00039","text":"【傳達笑意的繽紛舞步 伊呂波】AZKi&伊呂波"}}
+{"id":"la-name_live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00001","data":{"id":"la-name_live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00001","text":"【傳達笑意的繽紛舞步 伊呂波】伊呂波&空"}}
+{"id":"la-name_live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00013","data":{"id":"la-name_live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00013","text":"【傳達笑意的繽紛舞步 伊呂波】伊呂波&AZKi"}}
 {"id":"la-name_live_dial_voice_card_03001-5-uniq-0033-00_03001-to-03002","data":{"id":"la-name_live_dial_voice_card_03001-5-uniq-0033-00_03001-to-03002","text":"【策劃惡作劇的斑駁光影之森 Risu】Risu&Moona"}}
 {"id":"la-name_live_dial_voice_card_03001-5-uniq-0033-00_03001-to-03003","data":{"id":"la-name_live_dial_voice_card_03001-5-uniq-0033-00_03001-to-03003","text":"【策劃惡作劇的斑駁光影之森 Risu】Risu&Iofi"}}
 {"id":"la-name_live_dial_voice_card_03001-5-uniq-0033-00_myself","data":{"id":"la-name_live_dial_voice_card_03001-5-uniq-0033-00_myself","text":"【策劃惡作劇的斑駁光影之森 Risu】 SP技能"}}

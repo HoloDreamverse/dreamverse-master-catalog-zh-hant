@@ -14,10 +14,12 @@
 {"id":"la-feature_lock-friend-title","data":{"id":"la-feature_lock-friend-title","text":"好友"}}
 {"id":"la-feature_lock-gacha-title","data":{"id":"la-feature_lock-gacha-title","text":"轉蛋"}}
 {"id":"la-feature_lock-jump_rope-title","data":{"id":"la-feature_lock-jump_rope-title","text":"蹦蹦大跳繩"}}
+{"id":"la-feature_lock-live-negative-scroll-speed","data":{"id":"la-feature_lock-live-negative-scroll-speed","text":"解鎖條件：12/26 11:00"}}
 {"id":"la-feature_lock-live-title","data":{"id":"la-feature_lock-live-title","text":"Live"}}
 {"id":"la-feature_lock-live_tower-description","data":{"id":"la-feature_lock-live_tower-description","text":"解鎖條件：過關區域關卡「前進夢想舞台！任務開始」"}}
 {"id":"la-feature_lock-live_tower-title","data":{"id":"la-feature_lock-live_tower-title","text":"挑戰Live"}}
 {"id":"la-feature_lock-menu-title","data":{"id":"la-feature_lock-menu-title","text":"選單"}}
+{"id":"la-feature_lock-mini-game-trial-play","data":{"id":"la-feature_lock-mini-game-trial-play","text":"解鎖條件：過關主線關卡4話"}}
 {"id":"la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title","data":{"id":"la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title","text":"電玩巨蛋城硬幣兌換所"}}
 {"id":"la-feature_lock-mission_pass-description","data":{"id":"la-feature_lock-mission_pass-description","text":"解鎖條件：過關主線關卡5話"}}
 {"id":"la-feature_lock-mission_pass-title","data":{"id":"la-feature_lock-mission_pass-title","text":"任務通行證"}}
@@ -59,5 +61,11 @@
 {"id":"la-feature_lock-splash_ball","data":{"id":"la-feature_lock-splash_ball","text":"水花飛球"}}
 {"id":"la-feature_lock-story-title","data":{"id":"la-feature_lock-story-title","text":"影廳"}}
 {"id":"la-feature_lock-work-title","data":{"id":"la-feature_lock-work-title","text":"Holowork"}}
+{"id":"la-feature_lock_desc-chase","data":{"id":"la-feature_lock_desc-chase","text":"解鎖條件：過關1章區域關卡「夜色盛宴，火花四射的追逐戰」"}}
+{"id":"la-feature_lock_desc-circuit","data":{"id":"la-feature_lock_desc-circuit","text":"解鎖條件：過關主線關卡2章2話"}}
+{"id":"la-feature_lock_desc-combo_card_game","data":{"id":"la-feature_lock_desc-combo_card_game","text":"解鎖條件：過關主線關卡2章8話"}}
+{"id":"la-feature_lock_desc-cooking_puzzle","data":{"id":"la-feature_lock_desc-cooking_puzzle","text":"解鎖條件：過關主線關卡1章11話"}}
+{"id":"la-feature_lock_desc-shogi","data":{"id":"la-feature_lock_desc-shogi","text":"解鎖條件：過關3章區域關卡「漂漂大亂鬥開戰！」"}}
+{"id":"la-feature_lock_desc-splash_ball","data":{"id":"la-feature_lock_desc-splash_ball","text":"解鎖條件：過關主線關卡3章8話"}}
 {"id":"la-tips-exchange-area02-training-item-title","data":{"id":"la-tips-exchange-area02-training-item-title","text":"素材轉換所"}}
 {"id":"la-tips-park-character-shop-area02-hair-accessory-title","data":{"id":"la-tips-park-character-shop-area02-hair-accessory-title","text":"高帽商店"}}
