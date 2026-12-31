@@ -330,12 +330,12 @@
       "sha256": "7a60ba4296da03ecb16c166aa6e355aea3b155a9d1df00114e38914584c1c109"
     },
     "master/data/LangMusicMv_Cht.jsonl": {
-      "bytes": 20133,
-      "sha256": "7e05596d0cc9110fca3e794fb56a0ea2403c8301b58ad2cce0de824d577acc28"
+      "bytes": 20424,
+      "sha256": "8b489dba140e42db1df38dd5be6d6d3403a1fb2ec14327e92ac04f35fc7792c5"
     },
     "master/data/LangMusic_Cht.jsonl": {
-      "bytes": 264506,
-      "sha256": "c91f45e0fed6e48ea613465a1f6ed4017b1f5d3678049eb0a4601d7e87605162"
+      "bytes": 267414,
+      "sha256": "6b25bf96b6b7ce5f6f491b38b591548c833dbff7ab0967d40e7b3358f5a4e0ec"
     },
     "master/data/LangParkAccessory_Cht.jsonl": {
       "bytes": 22498,
@@ -504,7 +504,7 @@
   },
   "generatedBy": "dreamverse-master-updater",
   "lang": "cht",
-  "masterVersion": "e1f7d7f19a6cc36e13041897ce84db12594d1fb9647231d0dad466cbd3f37975",
+  "masterVersion": "13f35b3818af76ec18a915cd910c7de6f785913b69b84bc6a24c0cca60dfa45a",
   "notices": {
     "notices/notices_cht.json": {
       "bytes": 19229,

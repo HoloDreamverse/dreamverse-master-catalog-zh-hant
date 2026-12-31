@@ -1,0 +1,257 @@
+{
+  "currentVersion": "13f35b3818af",
+  "files": {
+    "added": [],
+    "changed": [
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-music_mv-m0555-mv-01-description"
+            },
+            "id": "la-music_mv-m0555-mv-01-description"
+          },
+          {
+            "data": {
+              "id": "la-music_mv-m0556-mv-01-description"
+            },
+            "id": "la-music_mv-m0556-mv-01-description"
+          },
+          {
+            "data": {
+              "id": "la-music_mv-m0738-mv-01-description"
+            },
+            "id": "la-music_mv-m0738-mv-01-description"
+          }
+        ],
+        "path": "master/data/LangMusicMv_Cht.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-music_arranger-m0555",
+              "text": "Farhan Sarasin"
+            },
+            "id": "la-music_arranger-m0555"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger-m0556",
+              "text": "mifumei"
+            },
+            "id": "la-music_arranger-m0556"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger-m0738",
+              "text": "New K"
+            },
+            "id": "la-music_arranger-m0738"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger_ruby-m0555",
+              "text": "FarhanSarasin"
+            },
+            "id": "la-music_arranger_ruby-m0555"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger_ruby-m0556",
+              "text": "mifumei"
+            },
+            "id": "la-music_arranger_ruby-m0556"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger_ruby-m0738",
+              "text": "NewK"
+            },
+            "id": "la-music_arranger_ruby-m0738"
+          },
+          {
+            "data": {
+              "id": "la-music_composer-m0555",
+              "text": "Farhan Sarasin"
+            },
+            "id": "la-music_composer-m0555"
+          },
+          {
+            "data": {
+              "id": "la-music_composer-m0556",
+              "text": "mifumei"
+            },
+            "id": "la-music_composer-m0556"
+          },
+          {
+            "data": {
+              "id": "la-music_composer-m0738",
+              "text": "OHTORA, New K"
+            },
+            "id": "la-music_composer-m0738"
+          },
+          {
+            "data": {
+              "id": "la-music_composer_ruby-m0555",
+              "text": "FarhanSarasin"
+            },
+            "id": "la-music_composer_ruby-m0555"
+          },
+          {
+            "data": {
+              "id": "la-music_composer_ruby-m0556",
+              "text": "mifumei"
+            },
+            "id": "la-music_composer_ruby-m0556"
+          },
+          {
+            "data": {
+              "id": "la-music_composer_ruby-m0738",
+              "text": "OHTORANewK"
+            },
+            "id": "la-music_composer_ruby-m0738"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist-m0555",
+              "text": "Datenkou"
+            },
+            "id": "la-music_lyricist-m0555"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist-m0556",
+              "text": "Stephanie Snyder"
+            },
+            "id": "la-music_lyricist-m0556"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist-m0738",
+              "text": "OHTORA"
+            },
+            "id": "la-music_lyricist-m0738"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist_ruby-m0555",
+              "text": "Datenkou"
+            },
+            "id": "la-music_lyricist_ruby-m0555"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist_ruby-m0556",
+              "text": "StephanieSnyder"
+            },
+            "id": "la-music_lyricist_ruby-m0556"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist_ruby-m0738",
+              "text": "OHTORA"
+            },
+            "id": "la-music_lyricist_ruby-m0738"
+          },
+          {
+            "data": {
+              "id": "la-music_title-m0555",
+              "text": "id:entity voices"
+            },
+            "id": "la-music_title-m0555"
+          },
+          {
+            "data": {
+              "id": "la-music_title-m0556",
+              "text": "Genesis"
+            },
+            "id": "la-music_title-m0556"
+          },
+          {
+            "data": {
+              "id": "la-music_title-m0738",
+              "text": "Lucky Loud"
+            },
+            "id": "la-music_title-m0738"
+          },
+          {
+            "data": {
+              "id": "la-music_title_ruby-m0555",
+              "text": "id:entityvoices"
+            },
+            "id": "la-music_title_ruby-m0555"
+          },
+          {
+            "data": {
+              "id": "la-music_title_ruby-m0556",
+              "text": "Genesis"
+            },
+            "id": "la-music_title_ruby-m0556"
+          },
+          {
+            "data": {
+              "id": "la-music_title_ruby-m0738",
+              "text": "LuckyLoud"
+            },
+            "id": "la-music_title_ruby-m0738"
+          },
+          {
+            "data": {
+              "id": "la-singer_name-m0555",
+              "text": "hololive Indonesia      "
+            },
+            "id": "la-singer_name-m0555"
+          },
+          {
+            "data": {
+              "id": "la-singer_name-m0556",
+              "text": "hololive English -Advent-"
+            },
+            "id": "la-singer_name-m0556"
+          },
+          {
+            "data": {
+              "id": "la-singer_name-m0738",
+              "text": "ReGLOSS"
+            },
+            "id": "la-singer_name-m0738"
+          },
+          {
+            "data": {
+              "id": "la-singer_name_ruby-m0555",
+              "text": "hololiveIndonesia"
+            },
+            "id": "la-singer_name_ruby-m0555"
+          },
+          {
+            "data": {
+              "id": "la-singer_name_ruby-m0556",
+              "text": "hololiveEnglish-Advent-"
+            },
+            "id": "la-singer_name_ruby-m0556"
+          },
+          {
+            "data": {
+              "id": "la-singer_name_ruby-m0738",
+              "text": "ReGLOSS"
+            },
+            "id": "la-singer_name_ruby-m0738"
+          }
+        ],
+        "path": "master/data/LangMusic_Cht.jsonl",
+        "removed": []
+      },
+      {
+        "path": "master/export-manifest.json"
+      },
+      {
+        "path": "master/manifest.redacted.json"
+      }
+    ],
+    "removed": []
+  },
+  "previousVersion": "e1f7d7f19a6c",
+  "schemaVersion": 2
+}

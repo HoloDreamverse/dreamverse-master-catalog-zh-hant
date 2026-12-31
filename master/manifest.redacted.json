@@ -1,7 +1,7 @@
 {
   "region": "jp",
   "appVersion": "1.3.100",
-  "version": "e1f7d7f19a6cc36e13041897ce84db12594d1fb9647231d0dad466cbd3f37975",
+  "version": "13f35b3818af76ec18a915cd910c7de6f785913b69b84bc6a24c0cca60dfa45a",
   "lang": "cht",
   "langOnly": true,
   "packCount": 125,
@@ -664,18 +664,18 @@
     },
     {
       "type": "LangMusicMv_Cht",
-      "fileName": "e8cfc17a065435f7946b55dd6b6922adbedcc8b439b59f6f4d763d69e062f7a6",
+      "fileName": "6a13dee9ea859a4afab9ff38aa0c6058409b458e68ff83a4f2341ac66d9533db",
       "fileSize": 45056,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusicMv_Cht/e8cfc17a065435f7946b55dd6b6922adbedcc8b439b59f6f4d763d69e062f7a6",
-      "cryptoKeySha256": "06f0dcfcc594f9e2727072aa2365c8a8a6b709dc3e6d044d0cfb905ec7819589",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusicMv_Cht/6a13dee9ea859a4afab9ff38aa0c6058409b458e68ff83a4f2341ac66d9533db",
+      "cryptoKeySha256": "ee16b126c402535d142437d939cf70a68dc6995372c106f4583369c496a93498",
       "cryptoKeyLength": 64
     },
     {
       "type": "LangMusic_Cht",
-      "fileName": "a094962da80d5f50012a865846b3c6047c9464546dd1b5c1ceea2fe435f5549f",
-      "fileSize": 311296,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusic_Cht/a094962da80d5f50012a865846b3c6047c9464546dd1b5c1ceea2fe435f5549f",
-      "cryptoKeySha256": "3506ca904dc90721274aff9413966520555f7f2de8657e278f45012bbb3f44ce",
+      "fileName": "b42767463cbde42272d392f30f782b916dc2c042154bfadacef13e1f3a89396a",
+      "fileSize": 315392,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusic_Cht/b42767463cbde42272d392f30f782b916dc2c042154bfadacef13e1f3a89396a",
+      "cryptoKeySha256": "5517dc9abca1f9a0b065d2b053a5f03d1a2cacd680a4d8d7b1b0fe274c627793",
       "cryptoKeyLength": 64
     },
     {
