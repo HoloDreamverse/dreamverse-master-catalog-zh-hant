@@ -11,6 +11,50 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-login_bonus-event-270101",
+     "title": "新春特別登入獎勵活動開始！",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/5e83a9e6315feda0e1caccfce5ad25f6aad46e9a479a5be4b26046154583de27/index.html",
+     "banner_asset_id": "img_banner_full_login-bonus-event-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-gacha-rockon-270101",
+     "title": "新春！必出1名5★Lock On轉蛋活動開始！",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/b3e8b7f0e752b6fa58a097dbe2ff53a16de205e86d819564e8443e574cdebc70/index.html",
+     "banner_asset_id": "img_banner_full_gacha-rockon-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-music-campaign-270101",
+     "title": "新春新增樂曲活動開始！",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/d3239e54347618396cb993cfc4bf7ae1c4b105e37c987935e175ae156fede664/index.html",
+     "banner_asset_id": "img_banner_full_info-music-campaign-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-shop-pack-new_year-270101",
+     "title": "紀念新春的期間限定禮包登場！",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/bb6dff69a1eaf6d74f39f2a128aa1f5052013e792d8c616658a4eff50109b6d0/index.html",
+     "banner_asset_id": "img_banner_full_shop-pack-new-year-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261226",
      "title": "唱歌跳舞♪Dreaming Idol轉蛋活動開始！",
      "type": 1,
@@ -294,50 +338,6 @@
      "banner_asset_id": "img_banner_full_area-a03",
      "start_time": 1790647200000,
      "start_time_utc": "2026-09-29T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260929",
-     "title": "Ver.1.2.0版本更新公告",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/a61026168c71d52aed419c72f5dc5473ab4a864e0907f92fb55a49f8bd8d1332/index.html",
-     "banner_asset_id": "img_banner_full_update-area03",
-     "start_time": 1790647200000,
-     "start_time_utc": "2026-09-29T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260909",
-     "title": "Ver.1.1.1更新公告",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/5dee08770d6abd5342da5a4dec0955545b734af594ae00001eeb24f7690216f1/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1788919200000,
-     "start_time_utc": "2026-09-09T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-chase",
-     "title": "全新小遊戲「夜色追逐戰」開幕！",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/8dab1da586492321b6e51da15329706050b9ecb2b0dbac7db074b95ca8e0e419/index.html",
-     "banner_asset_id": "img_banner_full_minigame-chase-260828",
-     "start_time": 1787882400000,
-     "start_time_utc": "2026-08-28T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260828",
-     "title": "Ver.1.1.0版本更新公告",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/8a5d2ec669252a40acf8ff694b3f68dba0dd11e65f15613d524c7569ff38778a/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1787882400000,
-     "start_time_utc": "2026-08-28T02:00:00Z",
      "external_url": ""
     }
    ]
